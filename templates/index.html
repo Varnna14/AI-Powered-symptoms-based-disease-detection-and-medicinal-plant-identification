@@ -1,0 +1,318 @@
+{% extends "base.html" %}
+{% block body %}
+
+<style>
+.service-two .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.service-two__card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.service-two__card-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+</style>
+
+<section class="main-slider main-slider__two">
+    <div class="main-slider__line-1"></div><!-- /.main-slider__line-1 -->
+    <div class="main-slider__line-2"></div><!-- /.main-slider__line-2 -->
+    <div class="main-slider__line-3"></div><!-- /.main-slider__line-3 -->
+    <div class="main-slider__line-4"></div><!-- /.main-slider__line-4 -->
+    <div class="main-slider__line-5"></div><!-- /.main-slider__line-5 -->
+    <div class="main-slider__line-6"></div><!-- /.main-slider__line-6 -->
+    <div class="swiper-container thm-swiper__slider" data-swiper-options='{
+        "slidesPerView": 1,
+        "loop": true,
+        "effect": "fade",
+        "autoplay": {
+            "delay": 5000
+        },
+        "navigation": {
+            "nextEl": "#main-slider__swiper-button-next",
+            "prevEl": "#main-slider__swiper-button-prev"
+        }
+    }'>
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <div class="image-layer" style="background-image: url(static/images/bg.jpg);">
+                </div>
+                <!-- /.image-layer -->
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12 text-center">
+    <span class="tagline">AI Powered Solutions</span>
+    <h2>Medicinal Recommendation</h2>
+    <a href="/about" class="thm-btn">Know More</a>
+    <!-- /.thm-btn -->
+</div>
+
+                    </div><!-- /.row -->
+                </div><!-- /.container -->
+            </div><!-- /.swiper-slide -->
+        </div><!-- /.swiper-wrapper -->
+    </div><!-- /.swiper-container thm-swiper__slider -->
+</section><!-- /.main-slider -->
+
+<section class="about-two">
+    <img src="static/images/icons/about-2-bg-1.png" alt="" class="about-two__bg">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="about-two__images">
+                    <img src="static/images/pepper.jpg" alt="" style="height:700px;width:600px">
+                    <img src="static/images/mint.jpg" alt="" style="height:500px;width:500px">
+                </div><!-- /.about-two__images -->
+            </div><!-- /.col-lg-6 -->
+
+           <div class="col-lg-6">
+    <div class="about-two__content">
+        <div class="block-title">
+            <div class="block-title__image"></div><!-- /.block-title__image -->
+            <p>Our Introduction</p>
+            <h3 style="color:black">Medicinal Plant Detection & <br>
+                Symptom-Based Medicine Recommendation</h3>
+        </div><!-- /.block-title -->
+
+        <div class="about-two__summery">
+            <p style="color:black">
+                This project utilizes <b>Deep Learning</b> and <b>AI-driven image recognition</b> to accurately identify
+                medicinal plants and recommend suitable treatments based on symptoms. The system can detect various
+                plant species using leaf and flower images and analyze user-reported symptoms to suggest herbal or
+                natural remedies. By integrating technology with traditional medicine, the project promotes accessible,
+                eco-friendly, and preventive healthcare solutions.
+            </p>
+        </div><!-- /.about-two__summery -->
+
+        <div class="row">
+            <div class="col-md-6">
+                <ul class="list-unstyled about-two__list" style="color:white">
+                    <li style="color:black">
+                        <i class="fa fa-check-circle"></i>
+                        AI-powered plant identification
+                    </li>
+                    <li style="color:black">
+                        <i class="fa fa-check-circle"></i>
+                        Symptom-based medicine recommendation
+                    </li>
+                    <li style="color:black">
+                        <i class="fa fa-check-circle"></i>
+                        Promotes natural & preventive healthcare
+                    </li>
+                </ul><!-- /.list-unstyled about-two__list -->
+            </div><!-- /.col-md-6 -->
+
+            <div class="col-md-6">
+                <div class="about-two__progress">
+                    <div class="about-two__progress-box">
+                        <div class="circle-progress"
+                            data-options='{ "value": 0.95,"thickness": 2,"emptyFill": "#f6f5f2","lineCap": "square", "size": 118, "fill": { "color": "#49a760" } }'>
+                            <span>95%</span>
+                        </div><!-- /.circle-progress -->
+                    </div><!-- /.about-two__progress-box -->
+                    <div class="about-two__progress-content">
+                        <h3 style="color:black">Plant Detection Accuracy</h3>
+                    </div><!-- /.about-two__progress-content -->
+                </div><!-- /.about-two__progress -->
+
+                <div class="about-two__progress">
+                    <div class="about-two__progress-box">
+                        <div class="circle-progress"
+                            data-options='{ "value": 0.90,"thickness": 2,"emptyFill": "#f6f5f2","lineCap": "square", "size": 118, "fill": { "color": "#49a760" } }'>
+                            <span>90%</span>
+                        </div><!-- /.circle-progress -->
+                    </div><!-- /.about-two__progress-box -->
+                    <div class="about-two__progress-content">
+                        <h3 style="color:black">Medicine Recommendation Accuracy</h3>
+                    </div><!-- /.about-two__progress-content -->
+                </div><!-- /.about-two__progress -->
+            </div><!-- /.col-md-6 -->
+        </div><!-- /.row -->
+    </div><!-- /.about-two__content -->
+</div><!-- /.col-lg-6 -->
+
+        </div><!-- /.row -->
+    </div><!-- /.container -->
+</section><!-- /.about-two -->
+
+
+<section class="feature-two">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-lg-4">
+                <div class="feature-two__box">
+                    <i class="agrikon-icon-tractor-1"></i>
+                    <p>Feature 01</p>
+                    <h3>AI-Powered <br>
+                        Medicinal Plant Detection</h3>
+                </div><!-- /.feature-two__box -->
+            </div><!-- /.col-md-12 col-lg-4 -->
+
+            <div class="col-md-12 col-lg-4">
+                <div class="feature-two__box">
+                    <i class="agrikon-icon-agriculture"></i>
+                    <p>Feature 02</p>
+                    <h3>Early Detection <br>
+                        of symptoms</h3>
+                </div><!-- /.feature-two__box -->
+            </div><!-- /.col-md-12 col-lg-4 -->
+
+            <div class="col-md-12 col-lg-4">
+                <div class="feature-two__box">
+                    <i class="agrikon-icon-farmer"></i>
+                    <p>Feature 03</p>
+                    <h3>Improved Yield <br>
+                        & Sustainability</h3>
+                </div><!-- /.feature-two__box -->
+            </div><!-- /.col-md-12 col-lg-4 -->
+        </div><!-- /.row -->
+    </div><!-- /.container -->
+</section><!-- /.feature-two -->
+
+<section class="service-two service-two__home-two">
+    <div class="service-two__bottom-curv"></div>
+    <div class="container">
+        <div class="block-title text-center">
+            <div class="block-title__image"></div>
+            <p>Our Features</p>
+            <h3>What We’re Offering</h3>
+        </div>
+        <div class="row">
+
+            <div class="col-sm-12 col-md-6 col-lg-3 d-flex">
+                <div class="service-two__card w-100" style="height: 480px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div class="service-two__card-image" style="height: 220px; overflow: hidden;">
+                        <img src="static/images/image3.jpg" alt="Medicinal Plant Detection" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="service-two__card-content" style="flex-grow: 1;">
+                        <h3><a href="#">Medicinal Plant Detection</a></h3>
+                        <p>Automatically identifies medicinal plants using deep learning models trained on leaf and plant image datasets for accurate recognition.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="service-two__card" style="height: 480px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div class="service-two__card-image" style="height: 220px; overflow: hidden;">
+                        <img src="static/images/pic1.jpg" alt="Symptom-Based Medicine Recommendation" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="service-two__card-content" style="flex-grow: 1;">
+                        <h3><a href="#">Symptom-Based Recommendation</a></h3>
+                        <p>Suggests herbal or natural remedies based on reported symptoms using an AI-powered recommendation system.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="service-two__card" style="height: 480px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div class="service-two__card-image" style="height: 220px; overflow: hidden;">
+                        <img src="static/images/pic3.jpg" alt="AI-Powered Analysis" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="service-two__card-content" style="flex-grow: 1;">
+                        <h3><a href="#">AI-Powered Analysis</a></h3>
+                        <p>Employs advanced CNN-based deep learning models to analyze plant features and provide precise medicinal classifications.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-12 col-md-6 col-lg-3">
+                <div class="service-two__card" style="height: 480px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div class="service-two__card-image" style="height: 220px; overflow: hidden;">
+                        <img src="static/images/pic8.jpg" alt="User Guidance" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="service-two__card-content" style="flex-grow: 1;">
+                        <h3><a href="#">User Guidance</a></h3>
+                        <p>Empowers users with AI-driven insights for identifying medicinal plants and choosing the right natural treatments for specific conditions.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<section class="video-one">
+    <img src="static/images/icons/video-bg-1-1.png" class="video-one__bg" alt="">
+    <div class="container">
+        <div class="row">
+            <!-- Video Section -->
+            <div class="col-lg-6">
+                <div class="video-one__image">
+                    <img src="static/images/pic9.jpg" alt="Medicinal Plant AI System" style="height:800px">
+                    <span class="video-one__text">AI for Smarter Healthcare</span><!-- /.video-one__text -->
+                </div><!-- /.video-one__image -->
+            </div><!-- /.col-lg-6 -->
+
+            <!-- Content Section -->
+            <div class="col-lg-6">
+                <div class="video-one__content">
+                    <div class="block-title">
+                        <div class="block-title__image"></div><!-- /.block-title__image -->
+                        <p>Get to know our project</p>
+                        <h3>Medicinal Plant Detection & Symptom-Based Medicine Recommendation</h3>
+                    </div><!-- /.block-title -->
+
+                    <div class="video-one__summery">
+                        <p>
+                            Our AI-powered system uses <b>deep learning</b> to identify medicinal plants with precision 
+                            and provide <b>natural medicine recommendations</b> based on user symptoms. By integrating 
+                            image-based plant recognition with intelligent symptom analysis, we promote the use of 
+                            <b>herbal treatments</b> and enhance access to traditional healthcare knowledge.
+                        </p>
+                    </div><!-- /.video-one__summery -->
+
+                    <ul class="list-unstyled video-one__list">
+                        <li>
+                            <i class="fa fa-check-circle"></i>
+                            Accurate identification of medicinal plants using CNN-based models.
+                        </li>
+                        <li>
+                            <i class="fa fa-check-circle"></i>
+                            Personalized medicine suggestions based on user-provided symptoms.
+                        </li>
+                        <li>
+                            <i class="fa fa-check-circle"></i>
+                            Promoting traditional and herbal healthcare through AI innovation.
+                        </li>
+                    </ul><!-- /.list-unstyled -->
+
+                </div><!-- /.video-one__content -->
+            </div><!-- /.col-lg-6 -->
+        </div><!-- /.row -->
+    </div><!-- /.container -->
+</section><!-- /.video-one -->
+
+
+
+
+
+
+
+
+<section class="call-to-action__two call-to-action__two-home-two jarallax" data-jarallax data-speed="0.3"
+    data-imgPosition="50% 50%">
+    <img class="call-to-action__two__bg jarallax-img" src="static/images/bg.jpg"
+        alt="parallax-image" />
+    <div class="container">
+        <h3>AI-Powered Medicinal Recommendation for a Smarter Future</h3>
+
+        <a href="/about" class="thm-btn">Discover More</a><!-- /.thm-btn -->
+    </div><!-- /.container -->
+</section><!-- /.call-to-action__two -->
+
+
+
+
+{% endblock body %}

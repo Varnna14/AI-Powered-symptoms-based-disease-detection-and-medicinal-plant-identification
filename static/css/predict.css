@@ -1,0 +1,433 @@
+/* Import fonts for consistency */
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+    position: relative;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+
+    background-image: url("../images/bg.jpg"); /* ✅ your background image path */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* optional: makes image stay fixed while scrolling */
+}
+
+
+
+
+
+
+
+/* MAIN CONTAINER (General for index and predict) */
+.container {
+    padding: 0 30px;
+    max-width: 960px;
+    margin: 30px auto 60px;
+    flex-grow: 1;
+    position: relative;
+    z-index: 1;
+    
+}
+
+/* General Content Sections Styling */
+.content-section {
+    padding: 40px 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+}
+
+.content-section:last-of-type {
+    margin-bottom: 0;
+}
+
+.content-section h2 {
+    font-family: 'Pacifico', cursive;
+    color: #346c5b;
+    font-size: 3.6rem;
+    margin-bottom: 25px;
+    position: relative;
+    text-shadow: 3px 3px 7px rgba(0, 0, 0, 0.15);
+    letter-spacing: 1px;
+}
+
+.content-section h2::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 5px;
+    background-color: #346c5b;
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.section-intro-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+/* --- PREDICT PAGE SPECIFIC STYLES --- */
+.predict-section {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+}
+
+.upload-form {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.upload-form input[type="file"] {
+    border: 2px dashed #346c5b;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f8fcf8;
+    cursor: pointer;
+    width: 100%;
+    max-width: 500px;
+    transition: all 0.3s ease;
+    color: #333; /* Ensure text color is visible */
+}
+
+.upload-form input[type="file"]::-webkit-file-upload-button {
+    visibility: hidden;
+}
+.upload-form input[type="file"]::before {
+    content: 'Select Image';
+    display: inline-block;
+    background: #346c5b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    outline: none;
+    white-space: nowrap;
+    -webkit-user-select: none;
+    user-select: none; /* Corrected: Added standard property */
+    margin-right: 15px;
+    transition: background-color 0.3s ease;
+}
+.upload-form input[type="file"]:hover::before {
+    background-color: #346c5b;
+}
+.upload-form input[type="file"]:hover {
+    border-color: #346c5b;
+    box-shadow: 0 0 15px rgba(86, 171, 47, 0.2);
+}
+
+.upload-form button[type="submit"] {
+    background-color: #346c5b;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.upload-form button[type="submit"]:hover {
+    background-color: #346c5b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.prediction-result {
+    margin-top: 40px;
+    background-color: #e8f5e9; /* Light green background */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #346c5b; /* Green accent border */
+    text-align: left;
+}
+
+.prediction-result h3 {
+    color: #346c5b;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.prediction-result p {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+}
+
+.prediction-result .confidence {
+    font-weight: 700;
+    color: #346c5b;
+}
+
+.predicted-image {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    border: 3px solid #346c5b;
+}
+
+.rice-description-container {
+    margin-top: 50px;
+    text-align: left;
+    padding: 30px;
+    background-color: #f8fcf8;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.rice-description-container h4 {
+    color: #346c5b;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-align: center;
+    position: relative;
+}
+.rice-description-container h4::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: #346c5b;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.rice-description-container .description-item {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #e0e0e0;
+}
+.rice-description-container .description-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.rice-description-container .description-item h5 {
+    color: #346c5b;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.rice-description-container .description-item p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+
+
+/* --- RESPONSIVE ADJUSTMENTS (COPIED AND ADAPTED) --- */
+@media (max-width: 992px) {
+    .navbar-custom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .logo {
+        margin-bottom: 15px;
+        margin-right: 0;
+        text-align: center;
+        width: 100%;
+    }
+    .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 10px;
+    }
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+    .nav-links li a {
+        display: block;
+        padding: 10px 0;
+    }
+    .nav-links .auth-links {
+        margin-left: 0;
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    /* Predict page specific responsiveness */
+    .upload-form input[type="file"] {
+        padding: 15px;
+    }
+    .upload-form input[type="file"]::before {
+        padding: 10px 15px;
+    }
+    .prediction-result {
+        padding: 25px;
+    }
+    .rice-description-container {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        margin: 20px 15px 40px;
+        padding: 0 20px;
+    }
+    .content-section {
+        padding: 30px 20px;
+    }
+    .content-section h2 {
+        font-size: 3rem;
+    }
+    .section-intro-text {
+        font-size: 1.05rem;
+        margin-bottom: 40px;
+    }
+    .prediction-result h3 {
+        font-size: 1.8rem;
+    }
+    .prediction-result p {
+        font-size: 1rem;
+    }
+    .rice-description-container h4 {
+        font-size: 1.6rem;
+    }
+    .rice-description-container .description-item h5 {
+        font-size: 1.3rem;
+    }
+    .rice-description-container .description-item p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 15px 10px 30px;
+        padding: 0 15px;
+    }
+    .content-section {
+        padding: 20px 15px;
+    }
+    .content-section h2 {
+        font-size: 2.5rem;
+    }
+    .content-section h2::after {
+        width: 80px;
+    }
+    .section-intro-text {
+        font-size: 0.95rem;
+        margin-bottom: 30px;
+    }
+    .upload-form input[type="file"] {
+        padding: 10px;
+    }
+    .upload-form input[type="file"]::before {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+    .upload-form button[type="submit"] {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    .prediction-result {
+        padding: 20px;
+    }
+    .prediction-result h3 {
+        font-size: 1.6rem;
+    }
+    .prediction-result p {
+        font-size: 0.9rem;
+    }
+    .predicted-image {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .rice-description-container {
+        padding: 20px;
+    }
+    .rice-description-container h4 {
+        font-size: 1.4rem;
+    }
+    .rice-description-container .description-item h5 {
+        font-size: 1.2rem;
+    }
+    .rice-description-container .description-item p {
+        font-size: 0.85rem;
+    }
+}
+
+
+
+/* Add this to your rice_classify.css file */
+
+/* Hide all description items by default */
+.rice-description-container .description-item {
+    display: none; /* This line is crucial for hiding them initially */
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #e0e0e0;
+}
+/* The last-child rule can remain as is */
+.rice-description-container .description-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Rest of your CSS remains the same */
+
+
+
+.explore-rice-btn {
+background-color: #ab4db9;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    width: 100%;
+    max-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.explore-rice-btn:hover {
+background-color: #346c5b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+

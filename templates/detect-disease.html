@@ -1,0 +1,585 @@
+{% extends "base.html" %}
+{% block body %}
+
+<style>
+  .recommendation-card {
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    background: #fff;
+  }
+
+  /* Hover Effect with subtle glow */
+  .recommendation-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(58, 123, 213, 0.2);
+  }
+
+  /* Increase icon circle size */
+  .icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+  }
+
+  /* Fade-in animation for entire section */
+  #recommendationsSection.fade-in {
+    animation: fadeIn 1s ease forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Responsive layout - cards appear larger */
+  @media (min-width: 992px) {
+    #recommendationsSection .col-lg-4 {
+      flex: 0 0 auto;
+      width: 45%;
+    }
+  }
+  .chatbot-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: white;
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    z-index: 999;
+  }
+
+  .chatbot-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Chat Container */
+  .chatbot-container {
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+    width: 350px;
+    height: 480px;
+    background: #ece5dd;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 0.3s ease;
+    z-index: 1000;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Header */
+  .chatbot-header {
+    background: #075e54;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .chat-logo {
+    height: 25px;
+    width: 25px;
+    margin-right: 10px;
+  }
+
+  .close-btn {
+    cursor: pointer;
+    font-size: 18px;
+  }
+
+  /* Messages Area */
+  .chatbot-messages {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: #128c7e #ece5dd;
+  }
+
+  .chatbot-messages::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .chatbot-messages::-webkit-scrollbar-thumb {
+    background-color: #128c7e;
+    border-radius: 10px;
+  }
+
+  /* Chat Bubbles */
+  .chat-bubble {
+    padding: 10px 14px;
+    border-radius: 18px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .user-msg {
+    align-self: flex-end;
+    background: #dcf8c6;
+    color: #000;
+    border-bottom-right-radius: 4px;
+  }
+
+  .bot-msg {
+    align-self: flex-start;
+    background: #fff;
+    color: #000;
+    border-bottom-left-radius: 4px;
+    border: 1px solid #ddd;
+  }
+
+  /* Input Area */
+  .chatbot-input {
+    display: flex;
+    border-top: 1px solid #ccc;
+    background: #f0f0f0;
+  }
+
+  .chatbot-input input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 0;
+    outline: none;
+    background: #f0f0f0;
+    font-size: 14px;
+  }
+
+  .chatbot-input button {
+    background: #128c7e;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .chatbot-input button:hover {
+    background: #075e54;
+  }
+
+</style>
+<section class="page-header">
+    <div class="page-header__bg" style="background-image: url(static/images/image4.jpg);"></div>
+    <!-- /.page-header__bg -->
+    <div class="container">
+
+        <h2>Predict Disease</h2>
+    </div><!-- /.container -->
+</section><!-- /.page-header -->
+
+<!-- ====================== SYMPTOM SELECTOR SECTION ====================== -->
+<section class="service-one service-one__about">
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <h2 class="mb-4" style="font-weight:700;color:#2b4c6f;">AI Symptom Selector</h2>
+        <p class="mb-5 text-muted">Type your symptoms below and get AI-based disease predictions with personalized health recommendations.</p>
+
+        <!-- Symptom Search Box -->
+        <div class="position-relative mb-4">
+          <input type="text" id="symptomSearch" class="form-control form-control-lg"
+            placeholder="Type or search for symptoms..." onkeyup="filterSymptoms()" onclick="filterSymptoms()" 
+            style="border-radius: 30px; border: 2px solid #3a7bd5;">
+
+          <!-- Scrollable dropdown -->
+          <div id="symptomDropdown" 
+               class="dropdown-content shadow" 
+               style="display:none; max-height:250px; overflow-y:auto; position:absolute; width:100%; background:white; border-radius:15px; z-index:10; text-align:left; margin-top:5px;">
+          </div>
+        </div>
+
+        <!-- Selected Symptoms -->
+        <div class="selected-symptoms mb-4">
+          <h5 class="fw-bold" style="color:#2b4c6f;">Selected Symptoms:</h5>
+          <ul id="selectedSymptomsList" class="list-inline" style="padding-left:0;"></ul>
+        </div>
+
+        <!-- Submit Button -->
+        <button id="predictButton" class="btn btn-primary px-5 py-2" 
+                style="border-radius:30px;background:linear-gradient(90deg,#3a7bd5,#00d2ff);border:none;">
+          <span class="fw-bold">Get Recommendation</span>
+        </button>
+
+        <!-- Response Message -->
+        <div id="response" class="mt-5 text-start"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="recommendationsSection" class="py-5" style="background:#f8faff; display:none;">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-5" style="color:#2b4c6f;">Your Health Recommendations</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Medications -->
+      <div class="col-md-5 col-lg-4">
+        <div class="card border-3 border-primary shadow-lg h-100 rounded-4 recommendation-card">
+          <div class="card-body">
+            <div class="icon-circle bg-primary bg-opacity-10 text-primary mb-3">
+              <i class="bi bi-capsule" style="font-size:2rem;"></i>
+            </div>
+            <h5 class="fw-bold text-primary">Medications</h5>
+            <hr class="w-25 mx-auto opacity-75">
+            <p id="medication" class="text-muted mt-3"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Precautions -->
+      <div class="col-md-5 col-lg-4">
+        <div class="card border-3 border-success shadow-lg h-100 rounded-4 recommendation-card">
+          <div class="card-body">
+            <div class="icon-circle bg-success bg-opacity-10 text-success mb-3">
+              <i class="bi bi-shield-check" style="font-size:2rem;"></i>
+            </div>
+            <h5 class="fw-bold text-success">Precautions</h5>
+            <hr class="w-25 mx-auto opacity-75">
+            <p id="precautions" class="text-muted mt-3"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Diet -->
+      <div class="col-md-5 col-lg-4">
+        <div class="card border-3 border-warning shadow-lg h-100 rounded-4 recommendation-card">
+          <div class="card-body">
+            <div class="icon-circle bg-warning bg-opacity-10 text-warning mb-3">
+              <i class="bi bi-egg-fried" style="font-size:2rem;"></i>
+            </div>
+            <h5 class="fw-bold text-warning">Diet</h5>
+            <hr class="w-25 mx-auto opacity-75">
+            <p id="diet" class="text-muted mt-3"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Workout -->
+      <div class="col-md-5 col-lg-4">
+        <div class="card border-3 border-danger shadow-lg h-100 rounded-4 recommendation-card">
+          <div class="card-body">
+            <div class="icon-circle bg-danger bg-opacity-10 text-danger mb-3">
+              <i class="bi bi-heart-pulse" style="font-size:2rem;"></i>
+            </div>
+            <h5 class="fw-bold text-danger">Workout</h5>
+            <hr class="w-25 mx-auto opacity-75">
+            <p id="workout" class="text-muted mt-3"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 🩺 Doctor Recommendation -->
+      <div class="col-md-5 col-lg-4">
+        <div class="card border-3 border-info shadow-lg h-100 rounded-4 recommendation-card">
+          <div class="card-body">
+            <div class="icon-circle bg-info bg-opacity-10 text-info mb-3">
+              <i class="bi bi-person-badge" style="font-size:2rem;"></i>
+            </div>
+            <h5 class="fw-bold text-info">Doctor Recommendation</h5>
+            <hr class="w-25 mx-auto opacity-75">
+            <p class="text-muted mt-3">Find a nearby specialist for your condition.</p>
+            <a id="doctorLink" href="#" target="_blank" class="btn btn-info text-white fw-semibold mt-2 px-4 py-2 rounded-pill shadow-sm">
+              <i class="bi bi-link-45deg me-2"></i>Find Doctors
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="call-to-action jarallax" data-jarallax data-speed="0.3" data-imgPosition="-80% 50%">
+    <img class="call-to-action__bg jarallax-img" src="static/images/bg.jpg" alt="parallax-image" />
+    <!-- /.call-to-action__bg -->
+    <div class="container">
+        <div class="call-to-action__content">
+            <i class="call-to-action__icon agrikon-icon-agriculture-2"></i>
+            <h3>Explore our AI-driven methodology for
+                Medicinal Recommendation</h3>
+        </div><!-- /.call-to-action__content -->
+        <div class="call-to-action__button">
+            <a href="/methodology" class="thm-btn">Learn Our Approach</a><!-- /.thm-btn -->
+        </div><!-- /.call-to-action__button -->
+    </div><!-- /.container -->
+</section><!-- /.call-to-action -->
+
+<div class="chatbot-button" onclick="toggleChat()">💬</div>
+  <div class="chatbot-container" id="chatContainer" style="display: none;">
+    <div class="chatbot-header">
+      AI Assistant
+      <span class="close-btn" onclick="toggleChat()">✖</span>
+    </div>
+    <div class="chatbot-messages" id="chatbox"></div>
+    <div class="chatbot-input">
+      <input type="text" id="userInput" placeholder="Ask something..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+<script>
+  // ✅ Inject symptoms_dict dynamically from Flask
+  const symptoms_dict = {{ symptoms_dict | tojson | safe }};
+
+  // --------------------------
+  // Populate dropdown
+  // --------------------------
+  function populateDropdown() {
+    const dropdown = document.getElementById('symptomDropdown');
+    dropdown.innerHTML = '';
+    for (const symptom in symptoms_dict) {
+      const div = document.createElement('div');
+      div.textContent = symptom.replace(/_/g, ' ');
+      div.style.padding = '10px 15px';
+      div.style.cursor = 'pointer';
+      div.onmouseenter = () => div.style.background = '#eef6ff';
+      div.onmouseleave = () => div.style.background = 'transparent';
+      div.onclick = () => selectSymptom(symptom);
+      dropdown.appendChild(div);
+    }
+  }
+
+  // --------------------------
+  // Filter dropdown based on input
+  // --------------------------
+  function filterSymptoms() {
+    const input = document.getElementById('symptomSearch');
+    const filter = input.value.toLowerCase();
+    const dropdown = document.getElementById('symptomDropdown');
+    const divs = dropdown.getElementsByTagName('div');
+    dropdown.style.display = 'block';
+
+    for (let i = 0; i < divs.length; i++) {
+      const text = divs[i].textContent || divs[i].innerText;
+      divs[i].style.display = text.toLowerCase().includes(filter) ? '' : 'none';
+    }
+  }
+
+  // --------------------------
+  // Add selected symptom
+  // --------------------------
+  function selectSymptom(symptom) {
+    const list = document.getElementById('selectedSymptomsList');
+
+    // ✅ Prevent duplicates
+    const alreadySelected = Array.from(list.getElementsByTagName('li'))
+      .some(li => li.textContent.replace('✕', '').trim() === symptom.replace(/_/g, ' '));
+    if (alreadySelected) return;
+
+    const li = document.createElement('li');
+    li.className = 'badge bg-light text-dark border rounded-pill px-3 py-2 me-2 mb-2';
+    li.textContent = symptom.replace(/_/g, ' ');
+
+    const del = document.createElement('span');
+    del.textContent = ' ✕';
+    del.style.cursor = 'pointer';
+    del.style.color = '#dc3545';
+    del.onclick = () => li.remove();
+
+    li.appendChild(del);
+    list.appendChild(li);
+
+    // Reset input and dropdown
+    document.getElementById('symptomSearch').value = '';
+    document.getElementById('symptomDropdown').style.display = 'none';
+  }
+
+  // --------------------------
+  // Predict disease (main)
+  // --------------------------
+  document.getElementById('predictButton').onclick = async () => {
+    const selectedSymptoms = [];
+    const items = document.getElementById('selectedSymptomsList').getElementsByTagName('li');
+
+    for (let i = 0; i < items.length; i++) {
+      const symptomText = items[i].textContent.replace('✕', '').trim();
+      const key = Object.keys(symptoms_dict).find(k => k.replace(/_/g, ' ') === symptomText);
+      if (key) selectedSymptoms.push(key);
+    }
+
+    // ⚠️ Check if user selected symptoms
+    if (selectedSymptoms.length === 0) {
+      document.getElementById('response').innerHTML = `
+        <p class="text-danger mt-3 text-center fw-bold">
+          ⚠️ Please select at least one symptom before submitting.
+        </p>`;
+      return;
+    }
+
+    // ⏳ Loading message
+    document.getElementById('response').innerHTML = `
+      <div class="spinner-border text-primary" role="status"></div>
+      <p class="text-primary mt-2">Analyzing your symptoms...</p>
+    `;
+
+    try {
+      const res = await fetch('/predict', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ symptoms: selectedSymptoms })
+      });
+
+      const data = await res.json();
+
+      if (data && data.details) {
+        const d = data.details;
+
+        // ✅ Update recommendation cards
+        document.getElementById('medication').innerText = d.medication || 'No medication available';
+        document.getElementById('diet').innerText = d.diet || 'No diet available';
+        document.getElementById('precautions').innerText = (d.precautions || []).join(', ');
+        document.getElementById('workout').innerText = d.workout || 'No workout available';
+
+        // 🩺 Doctor Recommendation
+        const doctorLink = document.getElementById('doctorLink');
+        if (doctorLink) {
+          doctorLink.href = d.doctor_link || "https://www.practo.com/doctors";
+          doctorLink.textContent = `Find Doctors for ${data.disease}`;
+        }
+
+        // ✅ Display predicted disease info
+        document.getElementById('response').innerHTML = `
+          <div class="result-card mt-4 text-start p-4 rounded-4 bg-white border border-3 border-info shadow-sm">
+            <h4 class="fw-bold text-info mb-3">
+              <i class="bi bi-activity me-2"></i> Predicted Disease: ${data.disease}
+            </h4>
+            <p><strong>Description:</strong> ${d.description}</p>
+            <p><strong>Common Symptoms:</strong> ${(d.symptoms || []).join(', ')}</p>
+          </div>
+        `;
+
+        // ✅ Show recommendations section with animation
+        const recSection = document.getElementById('recommendationsSection');
+        recSection.style.display = 'block';
+        recSection.classList.remove('fade-in');
+        void recSection.offsetWidth;
+        recSection.classList.add('fade-in');
+
+        // 🧹 Clear UI after prediction
+        document.getElementById('selectedSymptomsList').innerHTML = '';
+        document.getElementById('symptomSearch').value = '';
+        document.getElementById('symptomDropdown').style.display = 'none';
+      } else {
+        document.getElementById('response').innerHTML = `
+          <p class="text-danger fw-bold">❌ Unable to retrieve disease details.</p>
+        `;
+      }
+    } catch (err) {
+      console.error('Error:', err);
+      document.getElementById('response').innerHTML = `
+        <p class="text-danger fw-bold">❌ An error occurred while predicting disease.</p>
+      `;
+    }
+  };
+
+  // --------------------------
+  // Hide dropdown when clicking outside
+  // --------------------------
+  document.addEventListener('click', function(event) {
+    const dropdown = document.getElementById('symptomDropdown');
+    const searchBox = document.getElementById('symptomSearch');
+    if (!dropdown.contains(event.target) && !searchBox.contains(event.target)) {
+      dropdown.style.display = 'none';
+    }
+  });
+
+function toggleChat() {
+    const chatContainer = document.getElementById("chatContainer");
+    chatContainer.style.display = chatContainer.style.display === "none" ? "flex" : "none";
+  }
+
+  function sendMessage() {
+    const userInputElement = document.getElementById("userInput");
+    const userInput = userInputElement.value.trim();
+    const chatLog = document.getElementById("chatbox");
+    if (!userInput) return;
+
+    // Add user message bubble
+    const userBubble = document.createElement("div");
+    userBubble.className = "chat-bubble user-msg";
+    userBubble.textContent = userInput;
+    chatLog.appendChild(userBubble);
+
+    userInputElement.value = "";
+    chatLog.scrollTop = chatLog.scrollHeight;
+
+    fetch("/chatbot-disease", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          message: userInput
+        }),
+      })
+      .then(res => res.json())
+      .then(data => {
+        const botBubble = document.createElement("div");
+        botBubble.className = "chat-bubble bot-msg";
+        botBubble.textContent = data.reply || "Sorry, no response.";
+        chatLog.appendChild(botBubble);
+        chatLog.scrollTop = chatLog.scrollHeight;
+      })
+      .catch(err => {
+        const errorBubble = document.createElement("div");
+        errorBubble.className = "chat-bubble bot-msg";
+        errorBubble.textContent = "Error contacting server.";
+        chatLog.appendChild(errorBubble);
+        chatLog.scrollTop = chatLog.scrollHeight;
+      });
+  }
+  // --------------------------
+  // Initialize dropdown on page load
+  // --------------------------
+  populateDropdown();
+</script>
+ 
+
+
+{% endblock body %}

@@ -1,0 +1,2945 @@
+{
+  "Aloevera": [
+    {
+      "title": "Aloe Vera Juice for Digestion",
+      "image": "images/recipes/aloevera_juice.jpg",
+      "ingredients": [
+        "2 tablespoons fresh aloe vera gel",
+        "1 cup water",
+        "1 teaspoon lemon juice",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Extract fresh aloe vera gel from the leaf.",
+        "Blend the gel with 1 cup of water and lemon juice.",
+        "Strain and serve chilled.",
+        "Add honey for taste if desired."
+      ]
+    },
+    {
+      "title": "Aloe Vera Face Pack for Glowing Skin",
+      "image": "images/recipes/aloevera_facepack.jpg",
+      "ingredients": [
+        "2 tablespoons aloe vera gel",
+        "1 teaspoon turmeric",
+        "1 teaspoon honey"
+      ],
+      "instructions": [
+        "Mix aloe vera gel, turmeric, and honey into a smooth paste.",
+        "Apply the pack to your face evenly.",
+        "Leave it for 15-20 minutes.",
+        "Rinse with lukewarm water and pat dry."
+      ]
+    },
+    {
+      "title": "Aloe Vera Hair Mask for Strong Hair",
+      "image": "images/recipes/aloevera_hairmask.jpg",
+      "ingredients": [
+        "3 tablespoons aloe vera gel",
+        "2 tablespoons coconut oil",
+        "1 tablespoon castor oil"
+      ],
+      "instructions": [
+        "Combine all ingredients in a bowl and mix well.",
+        "Apply the mixture to the scalp and hair roots.",
+        "Leave it on for 30 to 45 minutes.",
+        "Wash with a mild shampoo and conditioner."
+      ]
+    },
+
+     {
+      "title": "Aloe Vera Hand Sanitizer (Natural)",
+      "image": "images/recipes/sanitizer.jpg",
+      "ingredients": [
+        "2/3 cup aloe vera gel",
+        "1/3 cup rubbing alcohol (70%+)",
+        "5–10 drops essential oil (lavender/tea tree)"
+      ],
+      "instructions": [
+        "Mix aloe gel and alcohol thoroughly.",
+        "Add essential oil and mix again.",
+        "Store in a small pump bottle and use as needed."
+      ]
+    },
+
+    {
+      "title": "Aloe Vera Eye Gel for Dark Circles",
+      "image": "images/recipes/alo_darkcircles.jpg",
+      "ingredients": [
+        "1 tbsp aloe vera gel",
+        "1/2 tsp almond oil",
+        "Vitamin E capsule (optional)"
+      ],
+      "instructions": [
+        "Mix aloe vera gel with almond oil and vitamin E.",
+        "Gently apply under the eyes at night.",
+        "Leave overnight and rinse in the morning."
+      ]
+    }
+  ],
+
+   "Amla": [
+    {
+      "title": "Amla Juice",
+      "image": "images/recipes/amla juice.jpg",
+      "ingredients": [
+        "4-5 fresh amla (Indian gooseberries)",
+        "1 cup water",
+        "1 tsp honey (optional)",
+        "Pinch of black salt"
+      ],
+      "instructions": [
+        "Wash and deseed the amlas.",
+        "Blend them with 1 cup water until smooth.",
+        "Strain the juice using a fine sieve.",
+        "Add honey and black salt as per taste.",
+        "Serve fresh or chilled."
+      ]
+    },
+
+{
+      "title": "Amla Candy",
+      "image": "images/recipes/amla-candy.jpg",
+      "ingredients": [
+        "500g amla",
+        "2 cups sugar",
+        "1/2 tsp cardamom powder",
+        "1/4 tsp black salt"
+      ],
+      "instructions": [
+        "Boil amlas for 5–6 minutes and let them cool.",
+        "Deseed and cut into small pieces.",
+        "Coat pieces with sugar and leave for 2–3 days in a glass jar.",
+        "Drain syrup and dry pieces under shade for 2 days.",
+        "Sprinkle cardamom and black salt before storing."
+      ]
+    },
+    {
+      "title": "Amla Chutney",
+      "image": "images/recipes/amla chutney.jpg",
+      "ingredients": [
+        "5-6 amla, deseeded and chopped",
+        "1 green chili",
+        "1 inch ginger",
+        "Few coriander leaves",
+        "Salt to taste",
+        "1/2 tsp cumin seeds"
+      ],
+      "instructions": [
+        "Grind all ingredients together to a smooth paste.",
+        "Add a few drops of water if needed.",
+        "Adjust salt and chili as per taste.",
+        "Serve with rice, roti, or snacks."
+      ]
+    },
+    {
+      "title": "Amla Pickle",
+      "image": "images/recipes/amla pickle.jpg",
+      "ingredients": [
+        "250g amla",
+        "2 tbsp mustard oil",
+        "1 tsp mustard seeds",
+        "1 tsp fenugreek seeds",
+        "1/2 tsp turmeric powder",
+        "1 tsp red chili powder",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Steam or boil amla for 3–4 minutes and separate into segments.",
+        "Heat mustard oil and let it cool slightly.",
+        "Add mustard and fenugreek seeds and let them crackle.",
+        "Add spices and mix well.",
+        "Mix in amla pieces, store in a clean jar, and sun dry for 2 to 3 days."
+      ]
+    }
+],
+
+ "Amruta_Balli": [
+    {
+      "title": "Amruta Balli Juice",
+      "image": "images/recipes/amrutha_juice.jpg",
+      "ingredients": [
+        "1 foot long fresh amrutha balli stem",
+        "1 cup water",
+        "1 tsp honey (optional)",
+        "Few tulsi leaves (optional)"
+      ],
+      "instructions": [
+        "Wash and crush the stem into small pieces.",
+        "Blend with water and strain using a fine cloth or strainer.",
+        "Add honey or tulsi leaves for enhanced taste and benefits.",
+        "Drink fresh, preferably in the morning."
+      ]
+    },
+    {
+
+     "title": "Amrutha Balli Decoction (Kashaya)",
+      "image": "images/recipes/amrutha kashaya.jpg",
+      "ingredients": [
+        "2-3 inch amrutha balli stem",
+        "2 cups water",
+        "1 tsp cumin seeds",
+        "1/2 tsp black pepper",
+        "1 small piece dry ginger"
+      ],
+      "instructions": [
+        "Crush the stem and add it to boiling water.",
+        "Add cumin, black pepper, and dry ginger.",
+        "Boil for 10–15 minutes until it reduces to half.",
+        "Strain and serve warm, once or twice a day."
+      ]
+    },
+    {
+      "title": "Immunity Booster Tea with Amrutha Balli",
+      "image": "images/recipes/immune-tea.jpg",
+      "ingredients": [
+        "1 small piece amrutha balli stem",
+        "5 tulsi leaves",
+        "1 tsp grated ginger",
+        "1/2 tsp turmeric powder",
+        "1 cup water"
+      ],
+      "instructions": [
+        "Add all ingredients to boiling water.",
+        "Let it simmer for 10 minutes.",
+        "Strain and sip hot.",
+        "Use during seasonal flu or cold."
+      ]
+    },
+    {
+      "title": "Amrutha Balli and Neem Paste",
+      "image": "images/recipes/amrutha paste.jpg",
+      "ingredients": [
+        "Fresh amrutha balli leaves or stem (1 handful)",
+        "Few neem leaves",
+        "1 tsp turmeric powder",
+        "Water to grind"
+      ],
+      "instructions": [
+        "Grind all ingredients into a thick paste.",
+        "Apply on skin infections, acne, or insect bites.",
+        "Leave for 10–15 minutes and rinse.",
+        "Use 2–3 times a week for best results."
+      ]
+    }
+],
+
+"Arali": [
+  {
+    "title": "Arali Leaf Paste for Joint Pain (External Use)",
+    "image": "images/recipes/arali paste.jpg",
+    "ingredients": [
+      "5 to 6 fresh Arali (oleander) leaves",
+      "2 tsp sesame oil",
+      "1 tsp turmeric powder"
+    ],
+    "instructions": [
+      "Grind Arali leaves into a fine paste with turmeric and sesame oil.",
+      "Warm slightly on low flame (do not boil).",
+      "Apply this paste to swollen joints or arthritic areas.",
+      "Leave on for 20–30 minutes and rinse with warm water."
+    ]
+  },
+  {
+    "title": "Arali Leaf Oil (External Herbal Massage Oil)",
+    "image": "images/recipes/arali oil.jpg",
+    "ingredients": [
+      "Handful of Arali leaves",
+      "100 ml coconut oil",
+      "1 tsp camphor"
+    ],
+    "instructions": [
+      "Heat coconut oil with crushed Arali leaves and camphor for 5–10 minutes.",
+      "Let it cool and strain.",
+      "Use this oil for external massage on muscles or joints.",
+      "Store in a clean glass bottle."
+    ]
+  },
+  {
+    "title": "Arali Bark Decoction for Blood Sugar Control",
+    "image": "images/recipes/arali_bark.jpg",
+    "ingredients": [
+      "1 tbsp dried Arali (Ficus racemosa) bark powder",
+      "2 cups water"
+    ],
+    "instructions": [
+      "Boil bark powder in water until reduced to half.",
+      "Strain and drink warm on an empty stomach.",
+      "Use once daily under supervision."
+    ]
+  },
+  {
+    "title": "Arali Fruit Paste for Mouth Ulcers",
+    "image": "images/recipes/arali_paste.jpg",
+    "ingredients": [
+      "2 to 3 ripe Arali fruits",
+      "1 tsp honey"
+    ],
+    "instructions": [
+      "Mash the fruits and mix with honey.",
+      "Apply gently to mouth ulcers using cotton.",
+      "Repeat 2–3 times a day until ulcers heal."
+    ]
+  },
+  {
+    "title": "Arali Leaf Poultice for Skin Infections",
+    "image": "images/recipes/arali_leaf.jpg",
+    "ingredients": [
+      "5 to 6  fresh Arali leaves",
+      "1 tsp turmeric",
+      "2 tsp coconut oil"
+    ],
+    "instructions": [
+      "Crush leaves to make a paste.",
+      "Add turmeric and coconut oil.",
+      "Warm slightly and apply to affected area.",
+      "Cover with a clean cloth and leave for 1 hour.",
+      "Repeat twice daily until healed."
+    ]
+  }
+],
+
+
+  "Ashoka": [
+    {
+      "title": "Ashoka Bark Decoction for Women's Health",
+      "image": "images/recipes/ashoka bark powder.jpg",
+      "ingredients": [
+        "1 tablespoon dried Ashoka bark (powdered or crushed)",
+        "2 cups water",
+        "1/2 teaspoon jaggery or honey (optional)"
+      ],
+      "instructions": [
+        "Boil Ashoka bark in 2 cups of water for 10–15 minutes.",
+        "Reduce to about 1 cup.",
+        "Strain and let it cool slightly.",
+        "Add jaggery or honey if desired.",
+        "Drink warm, preferably on an empty stomach during menstrual cycles (consult a physician for long-term use)."
+      ]
+    },
+    {
+      "title": "Ashoka Flower Herbal Tea",
+      "image": "images/recipes/ashoka tea.jpg",
+      "ingredients": [
+        "1 tablespoon dried Ashoka flowers or fresh if available",
+        "1 cup hot water",
+        "1/2 teaspoon fennel seeds",
+        "Honey or lemon (optional)"
+      ],
+      "instructions": [
+        "Add Ashoka flowers and fennel seeds to hot water.",
+        "Cover and steep for 5–7 minutes.",
+        "Strain and serve warm.",
+        "Add honey or lemon for flavor if needed."
+      ]
+    },
+    
+    {
+      "title": "Ashoka Bark Powder Capsule (DIY Supplement)",
+      "image": "images/recipes/ashoka bark powder.jpg",
+      "ingredients": [
+        "Ashoka bark powder (dry and finely ground)",
+        "Empty vegetarian capsules (size 0 or 00)"
+      ],
+      "instructions": [
+        "Fill the capsules with Ashoka bark powder using a capsule filler or by hand.",
+        "Store in an airtight container away from moisture.",
+        "Take 1 capsule daily with water (after consulting a qualified Ayurvedic practitioner)."
+      ]
+    }
+],
+
+    "Ashwagandha": [
+    {
+      "title": "Ashwagandha Milk Tonic",
+      "image": "images/recipes/ashw_milk tonic.jpg",
+      "ingredients": [
+        "1 cup milk",
+        "1 tsp ashwagandha powder",
+        "1/2 tsp cardamom",
+        "1 tsp jaggery or honey"
+      ],
+      "instructions":[ "Heat milk. Add ashwagandha powder, cardamom, and sweetener. Simmer for 5 minutes.",
+    "Drink warm at bedtime to reduce stress and improve sleep."]
+    },
+
+    {
+      "title": "Ashwagandha Energy Balls",
+      "image": "images/recipes/ashw_energyballs.jpg",
+      "ingredients": [
+        "1 cup dates",
+        "1/2 cup almonds",
+        "1/4 cup ashwagandha powder",
+        "1/4 cup shredded coconut"
+      ],
+      "instructions": ["Blend all ingredients. Roll into balls. Refrigerate for 30 minutes.",
+       "Consume 1-2 balls per day for immunity and stamina."]
+    },
+
+    {
+      "title": "Ashwagandha Ghee",
+      "image": "images/recipes/ghee.jpg",
+      "ingredients": [
+        "1 cup ghee",
+        "2 tbsp ashwagandha powder"
+      ],
+      "instructions":[ "Heat ghee on low flame. Add ashwagandha. Cook for 2-3 minutes. Store in a jar.",
+       "Take 1 tsp daily with warm water for vitality."]
+      
+    },
+    {
+      "title": "Ashwagandha Tea",
+      "image": "images/recipes/ashwagandha-Tea.jpg",
+      "ingredients": [
+        "1 cup water",
+        "1 tsp ashwagandha root or powder",
+        "1/2 tsp cinnamon"
+      ],
+      "instructions":[ "Boil all ingredients for 10 minutes. Strain and drink warm.",
+       "Drink in morning to boost immunity and reduce anxiety."]
+      
+    },
+    {
+      "title": "Ashwagandha Honey Paste",
+      "image": "images/recipes/ashwagandha Paste.jpg",
+      "ingredients": [
+        "2 tbsp ashwagandha powder",
+        "4 tbsp raw honey"
+      ],
+      "instructions": ["Mix into a smooth paste and store in a jar.",
+       "Take 1 tsp morning and night to reduce fatigue."]
+      
+    },
+    {
+      "title": "Ashwagandha Smoothie",
+      "image": "images/recipes/ashw_smoothie.jpg",
+      "ingredients": [
+        "1 banana",
+        "1/2 tsp ashwagandha powder",
+        "1 cup almond milk",
+        "1 tsp honey"
+      ],
+      "instructions":[ "Blend all ingredients into a smooth drink.",
+      "Consume post-workout or during fatigue."]
+     
+    }
+],
+
+  "Avacado": [
+    {
+      "title": "Avocado Salad",
+      "image": "images/recipes/avacado salad.jpg",
+      "ingredients": [
+        "1 ripe avocado",
+        "1 tomato, chopped",
+        "1/2 onion, chopped",
+        "1 tsp lemon juice",
+        "Salt and pepper to taste"
+      ],
+      "instructions": ["Chop and mix all ingredients gently. Serve fresh.",
+       "High in healthy fats and vitamins. Eat as a light meal."]
+      
+    },
+    {
+      "title": "Avocado Smoothie",
+      "image": "images/recipes/avacado smoothie.jpg",
+      "ingredients": [
+        "1 avocado",
+        "1 banana",
+        "1 cup milk or almond milk",
+        "1 tsp honey"
+      ],
+      "instructions":[ "Blend all ingredients until smooth.",
+      "Drink as a nutritious breakfast or post-exercise drink."]
+      
+    },
+    {
+      "title": "Avocado Toast",
+      "image": "images/recipes/avacado toast.jpg",
+      "ingredients": [
+        "1 slice whole grain bread",
+        "1/2 avocado, mashed",
+        "Salt, chili flakes, lemon juice"
+      ],
+      "instructions": ["Toast bread, spread mashed avocado, and sprinkle toppings.",
+      "Quick breakfast for heart and skin health."]
+      
+    },
+    {
+      "title": "Avocado Face Mask",
+      "image": "images/recipes/avacado face mask.jpg",
+      "ingredients": [
+        "1/2 ripe avocado",
+        "1 tbsp honey",
+        "1 tbsp yogurt"
+      ],
+      "instructions": ["Mash all into a paste. Apply on face for 15 minutes. Wash off.",
+       "Use twice a week for moisturized and glowing skin."]
+      
+    },
+    {
+      "title": "Avocado Dip (Guacamole)",
+      "image": "images/recipes/avacado recipe.jpg",
+      "ingredients": [
+        "2 ripe avocados",
+        "1 clove garlic",
+        "1 tomato",
+        "1 tbsp lemon juice",
+        "Salt to taste"
+      ],
+      "instructions":["Mash avocado. Mix all ingredients. Serve as a dip or spread.",
+       "Consume as a healthy snack or spread. Rich in fiber and antioxidants."]
+    
+    },
+
+    {
+      "title": "Avocado Hair Mask",
+      "image": "images/recipes/avacado hair mask.jpg",
+      "ingredients": [
+        "1 avocado",
+        "1 tbsp olive oil",
+        "1 egg yolk"
+      ],
+      "instructions": ["Blend all ingredients. Apply to hair. Leave for 30 min, rinse.",
+       "Use once a week for stronger, shinier hair."]
+    }
+      
+  ],
+
+   "Bamboo": [
+    {
+      "title": "Bamboo Shoot Stir Fry",
+      "image": "images/recipes/bamboo fry.jpg",
+      "ingredients": [
+        "1 cup tender bamboo shoots (boiled and sliced)",
+        "1 tablespoon oil",
+        "2 cloves garlic (chopped)",
+        "1 green chili (sliced)",
+        "Salt to taste",
+        "1/2 teaspoon turmeric"
+      ],
+      "instructions": [
+        "Heat oil in a pan, sauté garlic and green chili.",
+        "Add sliced bamboo shoots and stir well.",
+        "Add salt and turmeric, cook for 5–7 minutes.",
+        "Serve hot with rice or roti."
+      ]
+    },
+    {
+      "title": "Pickled Bamboo Shoots",
+      "image": "images/recipes/bamboo shoot.jpg",
+      "ingredients": [
+        "2 cups bamboo shoots (sliced)",
+        "1 tablespoon mustard seeds",
+        "1 tablespoon red chili powder",
+        "1/4 cup mustard oil",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Boil and dry bamboo shoots.",
+        "Heat mustard oil, cool slightly.",
+        "Add mustard seeds, chili powder, and salt.",
+        "Mix in bamboo shoots, store in jar, and sun dry for 2–3 days."
+      ]
+    },
+    {
+      "title": "Bamboo Shoot Curry",
+      "image": "images/recipes/bamboo curry.jpg",
+      "ingredients": [
+        "1 cup bamboo shoots",
+        "1 onion (chopped)",
+        "1 tomato (chopped)",
+        "1 tsp ginger-garlic paste",
+        "1 tsp garam masala",
+        "1/2 tsp turmeric",
+        "2 tsp oil",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Sauté onions, ginger-garlic paste in oil.",
+        "Add tomato, turmeric, salt, garam masala.",
+        "Add bamboo shoots and cook for 10–15 minutes.",
+        "Serve with rice."
+      ]
+    },
+    {
+      "title": "Fermented Bamboo Soup",
+      "image": "images/recipes/bamboo soup.jpg",
+      "ingredients": [
+        "1 cup fermented bamboo shoots",
+        "2 cups vegetable stock",
+        "1 onion (chopped)",
+        "1 green chili (optional)",
+        "Salt and pepper to taste"
+      ],
+      "instructions": [
+        "Boil all ingredients together for 10 minutes.",
+        "Season with salt and pepper.",
+        "Serve hot as a light soup."
+      ]
+    }
+  ],
+
+  "Basale": [
+    {
+      "title": "Basale Soppina Palya",
+      "image": "images/recipes/basale palya.jpg",
+      "ingredients": [
+        "2 cups chopped basale (Malabar spinach)",
+        "1 onion (chopped)",
+        "2 tsp oil",
+        "1/2 tsp mustard seeds",
+        "2 dried red chilies",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Heat oil, add mustard seeds and chilies.",
+        "Add onion, sauté, then add basale.",
+        "Add salt and cook covered until soft.",
+        "Serve as side dish."
+      ]
+    },
+    {
+      "title": "Basale Tambli (Yogurt Curry)",
+      "image": "images/recipes/basale tambli.jpg",
+      "ingredients": [
+        "1 cup basale leaves",
+        "1/2 cup grated coconut",
+        "1 green chili",
+        "1/2 tsp cumin",
+        "1 cup curd",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Boil basale leaves and cool.",
+        "Grind with coconut, cumin, chili.",
+        "Mix paste with curd and add salt.",
+        "Serve chilled with rice."
+      ]
+    },
+    {
+      "title": "Basale Dal",
+      "image": "images/recipes/basale dal.jpg",
+      "ingredients": [
+        "1 cup toor dal",
+        "1 cup basale leaves",
+        "1 tomato",
+        "1/2 tsp turmeric",
+        "Salt to taste",
+        "Tempering: mustard, garlic, red chili"
+      ],
+      "instructions": [
+        "Cook dal with tomato, turmeric, and basale.",
+        "Mash and boil to desired consistency.",
+        "Add tempering and serve with rice."
+      ]
+    },
+    {
+      "title": "Basale Pakoda",
+      "image": "images/recipes/basale pakoda.jpg",
+      "ingredients": [
+        "1 cup chopped basale",
+        "1/2 cup gram flour",
+        "1/4 cup rice flour",
+        "Spices (chili, turmeric, salt)",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Mix all ingredients into thick batter.",
+        "Drop spoonfuls in hot oil and fry.",
+        "Serve with chutney or tea."
+      ]
+    },
+    {
+      "title": "Basale Bonda",
+      "image": "images/recipes/basale bonda.jpg",
+      "ingredients": [
+        "1 cup basale",
+        "1/2 cup urad dal (soaked and ground)",
+        "Salt, ginger, green chili",
+        "Oil for deep frying"
+      ],
+      "instructions": [
+        "Mix chopped leaves with dal batter and spices.",
+        "Shape into balls and deep fry.",
+        "Serve hot with coconut chutney."
+      ]
+    }
+  ],
+
+  "Betel": [
+    {
+      "title": "Betel Leaf Chutney",
+      "image": "images/recipes/betel chutny.jpg",
+      "ingredients": [
+        "4 betel leaves",
+        "1/2 cup grated coconut",
+        "1 green chili",
+        "1 garlic clove",
+        "Salt and tamarind to taste"
+      ],
+      "instructions": [
+        "Grind all ingredients to a smooth paste.",
+        "Serve with dosa or idli."
+      ]
+    },
+    {
+      "title": "Betel Leaf Sharbat",
+      "image": "images/recipes/betel sharbat.jpg",
+      "ingredients": [
+        "3 betel leaves",
+        "1 tbsp gulkand",
+        "1/2 cup milk",
+        "1 tsp fennel seeds",
+        "Sugar (optional)"
+      ],
+      "instructions": [
+        "Blend all ingredients into a smooth drink.",
+        "Serve chilled with ice."
+      ]
+    },
+    {
+      "title": "Paan Ladoo",
+      "image": "images/recipes/betel ladoo.jpg",
+      "ingredients": [
+        "4 betel leaves (finely chopped)",
+        "1/2 cup condensed milk",
+        "1/4 cup desiccated coconut",
+        "2 tbsp gulkand",
+        "Cardamom powder"
+      ],
+      "instructions": [
+        "Mix coconut, gulkand, and condensed milk.",
+        "Add chopped betel leaves and cardamom.",
+        "Shape into ladoos and refrigerate."
+      ]
+    },
+    {
+      "title": "Stuffed Betel Leaf Snack",
+      "image": "images/recipes/betel snacks.jpg",
+      "ingredients": [
+        "Whole betel leaves",
+        "Grated paneer or coconut",
+        "Dates or jaggery",
+        "Cardamom, fennel"
+      ],
+      "instructions": [
+        "Place stuffing in center of leaf.",
+        "Roll and secure with clove or toothpick.",
+        "Serve as refreshing mouth freshener."
+      ]
+    },
+    {
+      "title": "Paan Ice Cream",
+      "image": "images/recipes/betel ice cream.jpg",
+      "ingredients": [
+        "4 betel leaves (pureed)",
+        "1/2 cup milk",
+        "1/2 cup cream",
+        "1/4 cup gulkand",
+        "Sugar to taste"
+      ],
+      "instructions": [
+        "Blend all ingredients, pour into container.",
+        "Freeze for 4-6 hours, serve chilled."
+      ]
+    }
+  ],
+
+  "Betel_Nut": [
+    {
+      "title": "Betel Nut Digestive Mix",
+      "image": "images/recipes/betel nut dige.jpg",
+      "ingredients": [
+        "1 tbsp powdered betel nut",
+        "1 tsp fennel seeds",
+        "1 tsp cardamom powder",
+        "Honey to taste"
+      ],
+      "instructions": [
+        "Mix all dry ingredients in a bowl.",
+        "Add honey and form small balls.",
+        "Consume after meals for digestion."
+      ]
+    },
+    {
+      "title": "Betel Nut Mouth Freshener",
+      "image": "images/recipes/mouth fresher.jpg",
+      "ingredients": [
+        "2 tbsp grated betel nut",
+        "1 tbsp crushed cloves",
+        "1 tbsp fennel seeds",
+        "1 tbsp rock sugar"
+      ],
+      "instructions": [
+        "Mix all ingredients together.",
+        "Store in an airtight jar.",
+        "Chew a small amount after meals."
+      ]
+    },
+  {
+  "title": "Betel Nut Dark Spot Removal ",
+  "image": "images/recipes/betelnut dark spot.jpg",
+  "ingredients": [
+    "1 small piece of Betel Nut (Areca Nut), finely powdered",
+    "1 teaspoon turmeric powder",
+    "1 tablespoon raw milk or rose water",
+    "1 teaspoon honey (optional)"
+  ],
+  "instructions": [
+    "Grind the betel nut into a fine powder if not already done.",
+    "Mix the betel nut powder with turmeric powder in a bowl.",
+    "Add raw milk or rose water slowly to form a smooth paste.",
+    "Optionally, add honey for added moisturizing effects.",
+    "Apply the paste evenly on the affected dark spot areas.",
+    "Leave it on for 15–20 minutes.",
+    "Gently scrub and rinse off with lukewarm water.",
+    "Use 2–3 times a week for visible results."
+  ]
+},
+    {
+      "title": "Traditional Paan with Betel Nut",
+      "image": "images/recipes/betelnut.jpg",
+      "ingredients": [
+        "1 betel leaf",
+        "1 tsp grated betel nut",
+        "1 tsp gulkand (rose preserve)",
+        "A pinch of slaked lime",
+        "1 clove"
+      ],
+      "instructions": [
+        "Place all ingredients on the betel leaf.",
+        "Fold into a cone and seal with a clove.",
+        "Chew slowly after meals."
+      ]
+    },
+    {
+      "title": "Betel Nut Herbal Powder",
+      "image": "images/recipes/betel nut powder.jpg",
+      "ingredients": [
+        "2 tbsp dried betel nut powder",
+        "1 tbsp dry ginger powder",
+        "1 tbsp black pepper powder",
+        "1 tsp rock salt"
+      ],
+      "instructions": [
+        "Mix all powders thoroughly.",
+        "Store in a jar.",
+        "Take 1/4 tsp with warm water twice a day."
+      ]
+    }
+  ],
+
+   "Brahmi": [
+    {
+      "title": "Brahmi Tea",
+      "image": "images/recipes/immune-tea.jpg",
+      "ingredients": [
+        "1 tsp dried brahmi leaves",
+        "1 cup water",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Boil water and add brahmi leaves.",
+        "Simmer for 5–7 minutes.",
+        "Strain and add honey if desired."
+      ]
+    },
+    {
+      "title": "Brahmi Juice",
+      "image": "images/recipes/brahmi juice.jpg",
+      "ingredients": [
+        "1 cup fresh brahmi leaves",
+        "1/2 cup water",
+        "Lemon juice",
+        "Honey"
+      ],
+      "instructions": [
+        "Blend brahmi leaves with water.",
+        "Strain the juice.",
+        "Add lemon and honey before serving."
+      ]
+    },
+    {
+      "title": "Brahmi Oil for Hair",
+      "image": "images/recipes/brahmi oil.jpg",
+      "ingredients": [
+        "1 cup coconut oil",
+        "1/2 cup dried brahmi leaves"
+      ],
+      "instructions": [
+        "Heat oil and add brahmi leaves.",
+        "Simmer on low flame for 20 minutes.",
+        "Cool, strain and store in a bottle."
+      ]
+    },
+    {
+      "title": "Brahmi Chutney",
+      "image": "images/recipes/brahmi chutny.jpg",
+      "ingredients": [
+        "1/2 cup fresh brahmi leaves",
+        "2 tbsp grated coconut",
+        "1 green chili",
+        "Salt to taste",
+        "Tamarind"
+      ],
+      "instructions": [
+        "Grind all ingredients to a smooth paste.",
+        "Serve with rice or dosa."
+      ]
+    },
+    {
+      "title": "Brahmi Ghee",
+      "image": "images/recipes/brahmi ghee.jpg",
+      "ingredients": [
+        "1 cup ghee",
+        "1/2 cup brahmi leaves paste"
+      ],
+      "instructions": [
+        "Heat ghee and add brahmi paste.",
+        "Simmer for 10 minutes.",
+        "Cool and store in a glass jar.",
+        "Take 1 tsp daily to boost memory."
+      ]
+    }
+  ],
+
+  "Castor": [
+    {
+      "title": "Castor Oil Hair Pack",
+      "image": "images/recipes/castor oil hair.jpg",
+      "ingredients": [
+        "2 tbsp castor oil",
+        "1 tbsp coconut oil",
+        "1 tsp lemon juice"
+      ],
+      "instructions": [
+        "Mix all ingredients.",
+        "Apply to scalp and hair.",
+        "Leave for 1 hour and wash off."
+      ]
+    },
+    {
+      "title": "Castor Oil for Constipation",
+      "image": "images/recipes/castor oil.jpg",
+      "ingredients": [
+        "1 tsp castor oil",
+        "1 cup warm water or milk"
+      ],
+      "instructions": [
+        "Mix castor oil in warm drink.",
+        "Consume early in the morning for relief."
+      ]
+    },
+    {
+      "title": "Castor Oil Eyebrow Growth",
+      "image": "images/recipes/castor eyebrow hair.jpg",
+      "ingredients": [
+        "Few drops castor oil"
+      ],
+      "instructions": [
+        "Apply castor oil to eyebrows at night.",
+        "Wash off in the morning."
+      ]
+    },
+    {
+      "title": "Castor Pack for Joint Pain",
+      "image": "images/recipes/castor pack.jpg",
+      "ingredients": [
+        "Castor oil",
+        "Clean cotton cloth",
+        "Hot water bag"
+      ],
+      "instructions": [
+        "Soak cloth in castor oil and apply to joint.",
+        "Cover with hot water bag for 20–30 minutes."
+      ]
+    },
+    {
+      "title": "Castor Oil Skin Softener",
+      "image": "images/recipes/Castor-oil-for-skin.jpg",
+      "ingredients": [
+        "1 tsp castor oil",
+        "1 tsp almond oil"
+      ],
+      "instructions": [
+        "Mix oils and massage into skin before sleep.",
+        "Rinse off in the morning."
+      ]
+    }
+  ],
+
+   "Curry_Leaf": [
+    {
+      "title": "Curry Leaf Chutney",
+      "image": "images/recipes/Curry-Leaves-Chutney.jpg",
+      "ingredients": [
+        "1 cup curry leaves",
+        "2 tbsp coconut",
+        "1 green chili",
+        "Salt to taste",
+        "Tamarind"
+      ],
+      "instructions": [
+        "Grind all ingredients into chutney.",
+        "Serve with dosa or rice."
+      ]
+    },
+    {
+      "title": "Curry Leaf Powder",
+      "image": "images/recipes/curry_powder.jpg",
+      "ingredients": [
+        "1 cup dried curry leaves",
+        "1 tsp cumin",
+        "1 tsp pepper",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Dry roast all ingredients.",
+        "Grind into a fine powder.",
+        "Store in an airtight jar."
+      ]
+    },
+    {
+      "title": "Curry Leaf Oil for Hair",
+      "image": "images/recipes/curry-leaves-hair-oil.jpg",
+      "ingredients": [
+        "1 cup curry leaves",
+        "1 cup coconut oil"
+      ],
+      "instructions": [
+        "Heat oil and add curry leaves.",
+        "Simmer for 10 mins and strain.",
+        "Apply regularly to strengthen hair."
+      ]
+    },
+    {
+      "title": "Curry Leaf Juice",
+      "image": "images/recipes/curry_juice.JPG",
+      "ingredients": [
+        "1 cup curry leaves",
+        "1/2 cup water",
+        "Lemon juice",
+        "Honey"
+      ],
+      "instructions": [
+        "Blend curry leaves with water.",
+        "Strain and mix with lemon juice and honey.",
+        "Drink on an empty stomach."
+      ]
+    },
+    {
+      "title": "Curry Leaf Rasam",
+      "image": "images/recipes/curry_rasam.jpg",
+      "ingredients": [
+        "1/2 cup curry leaves",
+        "1 tomato",
+        "1 tsp tamarind paste",
+        "Spices (mustard, cumin, asafoetida)",
+        "Salt"
+      ],
+      "instructions": [
+        "Boil all ingredients and simmer for 15 mins.",
+        "Serve hot with rice."
+      ]
+    },
+    {
+      "title": "Curry Leaf Hair Pack",
+      "image": "images/recipes/curry_hair_paste.jpg",
+      "ingredients": [
+        "1/2 cup curry leaves",
+        "2 tbsp yogurt"
+      ],
+      "instructions": [
+        "Grind curry leaves with yogurt.",
+        "Apply to scalp for 30 mins.",
+        "Rinse with mild shampoo."
+      ]
+    }
+  ],
+
+  "Doddapatre": [
+    {
+      "title": "Doddapatre Ajwain Kashaya (Herbal Decoction)",
+      "image": "images/recipes/doddapatre_kashaya.jpg",
+      "ingredients": [
+        "10-12 Doddapatre leaves",
+        "1/2 tsp ajwain seeds",
+        "1/2 tsp cumin seeds",
+        "2 cups water",
+        "1 tsp jaggery (optional)"
+      ],
+      "instructions": [
+        "Boil water with Doddapatre leaves, ajwain, and cumin for 10 minutes.",
+        "Strain and add jaggery if desired.",
+        "Drink warm to relieve cold and cough."
+      ]
+    },
+    {
+      "title": "Doddapatre Tambuli (Yogurt Based Side Dish)",
+      "image": "images/recipes/doddapatre_tambuli.jpg",
+      "ingredients": [
+        "6-8 Doddapatre leaves",
+        "1 cup curd",
+        "1 tsp coconut",
+        "1/2 tsp cumin seeds",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Sauté leaves for 2 minutes.",
+        "Grind with coconut and cumin to a fine paste.",
+        "Mix with curd and salt. Serve chilled with rice."
+      ]
+    },
+    {
+      "title": "Doddapatre Bajji (Fritters)",
+      "image": "images/recipes/doddapatre_bajji.jpg",
+      "ingredients": [
+        "10 Doddapatre leaves",
+        "1 cup gram flour (besan)",
+        "1/2 tsp chili powder",
+        "Salt to taste",
+        "Oil for frying"
+      ],
+      "instructions": [
+        "Make a batter with besan, chili powder, and salt.",
+        "Dip leaves and deep-fry until golden brown.",
+        "Serve hot with chutney."
+      ]
+    },
+    {
+      "title": "Doddapatre Chutney",
+      "image": "images/recipes/doddapatre_chutney.jpg",
+      "ingredients": [
+        "1 cup Doddapatre leaves",
+        "2 tbsp grated coconut",
+        "2 green chilies",
+        "1 tsp tamarind",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Roast leaves lightly.",
+        "Grind all ingredients to a chutney consistency.",
+        "Serve with dosa or idli."
+      ]
+    },
+    {
+      "title": "Doddapatre Tea",
+      "image": "images/recipes/doodapatre_tea.jpg",
+      "ingredients": [
+        "5-6 fresh leaves",
+        "1.5 cups water",
+        "1 tsp honey (optional)",
+        "Few drops of lemon"
+      ],
+      "instructions": [
+        "Boil water with the leaves for 5 minutes.",
+        "Strain and add lemon and honey if desired.",
+        "Drink to relieve throat irritation."
+      ]
+    },
+    {
+      "title": "Doddapatre Gojju (Tangy Curry)",
+      "image": "images/recipes/doddapatre_gojju.jpg",
+      "ingredients": [
+        "1 cup chopped Doddapatre leaves",
+        "2 tbsp tamarind pulp",
+        "1 tsp jaggery",
+        "Salt and spices as required"
+      ],
+      "instructions": [
+        "Cook leaves with tamarind and jaggery until soft.",
+        "Add salt and spices, mash slightly, and simmer.",
+        "Serve with hot rice."
+      ]
+    },
+    {
+      "title": "Doddapatre Chitranna (Herbal Lemon Rice)",
+      "image": "images/recipes/doddapatre_rice.jpeg",
+      "ingredients": [
+        "1 cup cooked rice (preferably cooled)",
+        "5-6 fresh Doddapatre leaves (Indian Borage)",
+        "1 green chili (slit)",
+        "1 tsp mustard seeds",
+        "1 tsp urad dal",
+        "1 tsp chana dal",
+        "1 tbsp oil",
+        "A few curry leaves",
+        "1/4 tsp turmeric powder",
+        "1 tbsp lemon juice",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Wash and finely chop the Doddapatre leaves.",
+        "Heat oil in a pan. Add mustard seeds, let them splutter.",
+        "Add urad dal, chana dal, and sauté until golden.",
+        "Add green chili, curry leaves, and chopped Doddapatre. Cook for 2–3 minutes.",
+        "Add turmeric and salt. Mix well.",
+        "Add the cooked rice and combine gently.",
+        "Drizzle lemon juice, mix, and cook for another minute.",
+        "Serve hot with pickle or curd."
+      ]
+    },
+
+    {
+      "title": "Doddapatre Soup (Indian Borage Herbal Soup)",
+      "image": "images/recipes/doddaptre_soup.jpg",
+      "ingredients": [
+        "10-12 Doddapatre leaves",
+        "1 small onion (chopped)",
+        "1 small tomato (chopped)",
+        "2 cloves garlic",
+        "1/2 tsp cumin seeds",
+        "1/2 tsp pepper",
+        "1 tsp ghee or oil",
+        "2 cups water",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Heat ghee in a pot. Add cumin, garlic, and sauté.",
+        "Add onion and tomato. Cook till soft.",
+        "Add Doddapatre leaves and sauté for 2 minutes.",
+        "Add 2 cups water, salt, and pepper. Boil for 8–10 minutes.",
+        "Let it cool slightly and blend until smooth.",
+        "Strain and reheat if needed.",
+        "Serve hot with a dash of pepper on top."
+      ]
+    }
+  ],
+
+ "Ekka": [
+    {
+      "title": "Ekka Leaf Paste for Joint Pain",
+      "image": "images/recipes/ekka_paste.jpg",
+      "ingredients": [
+        "Fresh Calotropis (Ekka) leaves",
+        "Few drops of castor oil"
+      ],
+      "instructions": [
+        "Grind fresh Ekka leaves into a paste.",
+        "Mix with castor oil and warm slightly.",
+        "Apply externally to joints for pain relief."
+      ]
+    },
+    
+  {
+    "title": "Ekka Herbal Oil for Joint Pain",
+    "image": "images/recipes/ekka_oil.jpg",
+    "ingredients": [
+      "5–6 fresh Ekka (Calotropis) leaves",
+      "100 ml sesame oil",
+      "1 small piece of camphor (optional)"
+    ],
+    "instructions": [
+      "Wash and chop the Ekka leaves.",
+      "Heat sesame oil in a pan on low flame.",
+      "Add the leaves and cook for 5–7 minutes until they darken.",
+      "Add camphor if desired and stir until it melts.",
+      "Turn off the heat and cool.",
+      "Strain the oil and store in a clean glass bottle.",
+      "Apply warm oil on joints and massage gently."
+    ]
+  },
+
+    {
+      "title": "Ekka Wound Dressing",
+      "image": "images/recipes/ekka_wound.jpg",
+      "ingredients": [
+        "Fresh Ekka leaves",
+        "Turmeric powder"
+      ],
+      "instructions": [
+        "Apply turmeric to cleaned wound.",
+        "Wrap with warm Ekka leaf like a bandage.",
+        "Used for minor cuts and insect bites."
+      ]
+    }
+  ],
+
+"Ganike": [
+    {
+      "title": "Ganike Leaf Stir-Fry",
+      "image": "images/recipes/ganike_fry.jpg",
+      "ingredients": [
+        "1 cup Ganike leaves",
+        "1 tsp mustard seeds",
+        "1 red chili",
+        "Grated coconut (optional)"
+      ],
+      "instructions": [
+        "Sauté mustard, chili, and add chopped leaves.",
+        "Cook until soft, garnish with coconut.",
+        "Serve with rice or chapati."
+      ]
+    },
+
+    {
+  "title": "Ganike Gojju",
+  "image": "images/recipes/ganike_gojju.jpg",
+  "ingredients": [
+    "1 cup Ganike leaves (nightshade leaves)",
+    "1 small lemon-sized tamarind (soaked)",
+    "2 tsp jaggery",
+    "1 tsp mustard seeds",
+    "1/2 tsp turmeric powder",
+    "2 dry red chilies",
+    "1 tbsp oil",
+    "Salt to taste"
+  ],
+  "instructions": [
+    "Wash and chop Ganike leaves finely.",
+    "In a pan, heat oil and splutter mustard seeds. Add red chilies and turmeric.",
+    "Add chopped Ganike leaves and sauté for 2-3 minutes.",
+    "Add tamarind pulp, jaggery, salt, and some water.",
+    "Let it simmer until the mixture thickens to a gojju consistency.",
+    "Serve hot with rice or dosa."
+  ]
+},
+{
+  "title": "Ganike Kashaya",
+  "image": "images/recipes/ganike_kashaya.jpg",
+  "ingredients": [
+    "10-12 Ganike leaves",
+    "1/2 tsp cumin seeds",
+    "1/2 tsp black pepper",
+    "1 small piece of dry ginger (or 1/4 tsp dry ginger powder)",
+    "1 tsp jaggery",
+    "2 cups water"
+  ],
+  "instructions": [
+    "Wash the Ganike leaves thoroughly.",
+    "Boil water in a pan. Add the leaves, cumin, pepper, and dry ginger.",
+    "Let it boil for 7-10 minutes on medium flame.",
+    "Add jaggery and stir well.",
+    "Strain and serve warm as a herbal drink."
+  ]
+}   
+    
+  ],
+  "Gauva": [
+    {
+      "title": "Guava Leaf Tea for Digestion",
+      "image": "images/recipes/guava_tea.jpg",
+      "ingredients": [
+        "10 fresh guava leaves",
+        "2 cups water",
+        "1 teaspoon honey (optional)"
+      ],
+      "instructions": [
+        "Wash the guava leaves thoroughly.",
+        "Boil them in 2 cups of water for 10–15 minutes.",
+        "Strain the tea into a cup.",
+        "Add honey if desired and drink warm."
+      ]
+    },
+    {
+      "title": "Guava Leaf Hair Rinse for Hair Fall",
+      "image": "images/recipes/guava_hair.jpg",
+      "ingredients": [
+        "15 guava leaves",
+        "4 cups water"
+      ],
+      "instructions": [
+        "Boil guava leaves in water for 20 minutes.",
+        "Cool the mixture and strain.",
+        "Use as a final rinse after shampooing to reduce hair fall."
+      ]
+    },
+    {
+      "title": "Guava Leaf Steam for Skin Cleansing",
+      "image": "images/recipes/guava_steam.jpg",
+      "ingredients": [
+        "10 guava leaves",
+        "1 liter boiling water"
+      ],
+      "instructions": [
+        "Add guava leaves to boiling water.",
+        "Lean over the pot with a towel over your head to trap the steam.",
+        "Steam your face for 5–10 minutes.",
+        "Helps cleanse pores and reduce acne."
+      ]
+    },
+    {
+      "title": "Guava Leaf Mouth Rinse for Oral Health",
+      "image": "images/recipes/guava_mouth.jpg",
+      "ingredients": [
+        "5–6 guava leaves",
+        "1 cup water",
+        "1/4 tsp salt"
+      ],
+      "instructions": [
+        "Boil the leaves in water for 10 minutes.",
+        "Strain and let cool slightly.",
+        "Add salt and use as a mouth rinse to treat gum problems and bad breath."
+      ]
+    },
+    {
+      "title": "Guava Leaf Paste for Wound Healing",
+      "image": "images/recipes/guava_wound.jpg",
+      "ingredients": [
+        "Fresh guava leaves",
+        "Few drops of water"
+      ],
+      "instructions": [
+        "Crush or grind guava leaves into a thick paste with water.",
+        "Apply the paste directly on minor cuts or wounds.",
+        "Cover with a clean cloth or bandage.",
+        "Helps reduce inflammation and speeds up healing."
+      ]
+    },
+    {
+      "title": "Guava Leaf Decoction for Diabetes",
+      "image": "images/recipes/guava_decoction.jpg",
+      "ingredients": [
+        "10 guava leaves",
+        "2 cups water"
+      ],
+      "instructions": [
+        "Boil guava leaves in water for 15 minutes.",
+        "Strain and drink warm on an empty stomach in the morning.",
+        "Can help regulate blood sugar levels naturally."
+      ]
+    },
+
+  {
+      "title": "Guava Smoothie",
+      "image": "images/recipes/guava_smoothie.jpg",
+      "ingredients": [
+        "2 ripe guavas",
+        "1 cup chilled yogurt",
+        "1 tbsp honey",
+        "1/2 tsp cardamom powder",
+        "Ice cubes"
+      ],
+      "instructions": [
+        "Peel and deseed the guavas.",
+        "Blend all ingredients until smooth.",
+        "Strain if needed, pour into glasses.",
+        "Serve chilled."
+      ]
+    },
+    {
+      "title": "Spicy Guava Chutney",
+      "image": "images/recipes/guava_chutney.jpg",
+      "ingredients": [
+        "1 ripe guava",
+        "2 green chilies",
+        "1 small bunch coriander",
+        "1/2 tsp cumin seeds",
+        "Salt to taste",
+        "Juice of 1/2 lemon"
+      ],
+      "instructions": [
+        "Chop guava and remove seeds.",
+        "Grind all ingredients to a smooth paste.",
+        "Serve with dosa, idli, or paratha."
+      ]
+    }
+  ],
+
+  "Geranium": [
+    {
+      "title": "Geranium Tea",
+      "image": "images/recipes/geranium_tea.jpg",
+      "ingredients": [
+        "5 fresh geranium leaves",
+        "2 cups water",
+        "1 tsp honey (optional)"
+      ],
+      "instructions": [
+        "Boil water and add geranium leaves.",
+        "Simmer for 5-7 mins.",
+        "Strain, add honey, and serve warm."
+      ]
+    },
+    {
+      "title": "Geranium-Infused Oil",
+      "image": "images/recipes/geranium_oil.jpg",
+      "ingredients": [
+        "1 cup dried geranium leaves",
+        "1 cup coconut or olive oil"
+      ],
+      "instructions": [
+        "Heat oil lightly and add dried leaves.",
+        "Let it steep for 1–2 weeks in a jar.",
+        "Strain and store in dark bottle."
+      ]
+    },
+   
+    {
+      "title": "Geranium Face Toner",
+      "image": "images/recipes/geranium_toner.jpg",
+      "ingredients": [
+        "Handful of fresh geranium leaves",
+        "1 cup distilled water"
+      ],
+      "instructions": [
+        "Boil leaves in water for 10 mins.",
+        "Cool, strain, and use as a facial mist."
+      ]
+    },
+    
+    {
+      "title": "Geranium Foot Scrub",
+      "image": "images/recipes/geranium_scrub.jpg",
+      "ingredients": [
+        "1/2 cup sugar",
+        "2 tbsp coconut oil",
+        "1 tsp crushed dried geranium leaves"
+      ],
+      "instructions": [
+        "Mix all ingredients into a scrub.",
+        "Massage feet and rinse off."
+      ]
+    }
+  ],
+
+   "Henna": [
+   {
+  "title": "Henna Hair Pack",
+  "image": "images/recipes/henna_hair.jpg",
+  "ingredients": [
+    "1 cup fresh Henna leaves or 5 tbsp Henna powder",
+    "1/2 cup yogurt or water (as needed)",
+    "1 tbsp lemon juice",
+    "1 tbsp coconut oil or castor oil",
+    "1 tsp fenugreek powder (optional)"
+  ],
+  "instructions": [
+    "Grind fresh Henna leaves into a fine paste or use ready-made powder.",
+    "Mix with yogurt (or water) to form a smooth paste.",
+    "Add lemon juice, oil, and fenugreek powder. Mix well.",
+    "Let it sit for 1-2 hours for dye release.",
+    "Apply to scalp and hair, leave for 1–2 hours.",
+    "Rinse thoroughly with water. Avoid shampooing immediately."
+  ]
+},
+{
+  "title": "Henna Cooling Decoction (External Use)",
+  "image": "images/recipes/henna_decoction.jpg",
+  "ingredients": [
+    "15–20 fresh Henna leaves",
+    "2 cups water",
+    "1/4 tsp turmeric powder",
+    "A few Tulsi (basil) leaves (optional)"
+  ],
+  "instructions": [
+    "Boil Henna and Tulsi leaves in water for 10–15 minutes.",
+    "Add turmeric and simmer for another 5 minutes.",
+    "Cool down and strain the decoction.",
+    "Use externally as a body wash during summer or soak feet for cooling effect."
+  ]
+},
+{
+  "title": "Henna Paste for Hand Design",
+  "image": "images/recipes/henna_design.jpg",
+  "ingredients": [
+    "1/2 cup Henna powder (pure and finely sifted)",
+    "1/4 cup lemon juice (freshly squeezed)",
+    "1 tsp sugar",
+    "1–2 drops eucalyptus oil",
+    "Water (as needed for consistency)"
+  ],
+  "instructions": [
+    "Sift the Henna powder to remove clumps and impurities.",
+    "Slowly add lemon juice and mix to form a thick paste.",
+    "Add sugar and eucalyptus oil, and mix until smooth.",
+    "Cover the bowl with plastic wrap and let the paste rest for 6–8 hours (or overnight) for dye release.",
+    "Adjust the consistency with a little water if needed.",
+    "Fill the paste into a plastic cone or applicator bottle.",
+    "Use to create intricate hand designs. Leave the paste on skin for at least 4–6 hours (preferably overnight).",
+    "Once dry, scrape off the Henna (don’t wash), and apply a sugar-lemon sealant or natural oil for a deeper stain."
+  ]
+}
+
+   
+  ],
+
+  "Hibiscus": [
+    {
+      "title": "Hibiscus Tea",
+      "image": "images/recipes/hibiscus_tea.jpg",
+      "ingredients": [
+        "2 tbsp dried hibiscus petals",
+        "2 cups water",
+        "1 tsp honey (optional)",
+        "Few drops of lemon juice"
+      ],
+      "instructions": [
+        "Boil water and add hibiscus petals.",
+        "Steep for 5–7 minutes.",
+        "Strain into a cup, add honey and lemon juice.",
+        "Serve hot or cold."
+      ]
+    },
+    {
+      "title": "Hibiscus Hair Mask",
+      "image": "images/recipes/hibiscus_hair_pack.jpg",
+      "ingredients": [
+        "5 fresh hibiscus flowers",
+        "5 hibiscus leaves",
+        "2 tbsp yogurt"
+      ],
+      "instructions": [
+        "Grind flowers and leaves into a paste.",
+        "Mix with yogurt to form a smooth mask.",
+        "Apply to scalp and hair, leave for 30 mins.",
+        "Rinse with mild shampoo."
+      ]
+    },
+    {
+      "title": "Hibiscus Face Pack",
+      "image": "images/recipes/hibiscus_face_pack.jpg",
+      "ingredients": [
+        "2 tbsp hibiscus petal powder",
+        "1 tsp honey",
+        "1 tsp rose water"
+      ],
+      "instructions": [
+        "Mix all ingredients to form a paste.",
+        "Apply to face, avoiding eyes.",
+        "Leave on for 15–20 minutes.",
+        "Rinse with lukewarm water."
+      ]
+    },
+    {
+      "title": "Hibiscus Syrup",
+      "image": "images/recipes/hibiscus_syrup.jpg",
+      "ingredients": [
+        "1 cup dried hibiscus petals",
+        "1 cup sugar",
+        "2 cups water",
+        "1 tsp lemon juice"
+      ],
+      "instructions": [
+        "Boil petals in water for 10 mins.",
+        "Strain and return to heat.",
+        "Add sugar and stir until thickened.",
+        "Add lemon juice and let cool.",
+        "Store in glass bottle."
+      ]
+    },
+    {
+      "title": "Hibiscus Oil for Hair",
+      "image": "images/recipes/hibiscus_hair_oil.jpg",
+      "ingredients": [
+        "10 hibiscus flowers",
+        "1 cup coconut oil",
+        "5 hibiscus leaves"
+      ],
+      "instructions": [
+        "Heat coconut oil and add crushed flowers and leaves.",
+        "Simmer for 5–10 minutes and let cool.",
+        "Strain and store in glass bottle.",
+        "Massage into scalp before shampooing."
+      ]
+    }
+  ],
+
+   "Honge": [
+    {
+      "title": "Honge Oil Massage",
+      "image": "images/recipes/honge_massage.jpg",
+      "ingredients": [
+        "100 ml honge (karanja) oil",
+        "1 tsp camphor (optional)"
+      ],
+      "instructions": [
+        "Warm the honge oil gently.",
+        "Add camphor if desired and mix well.",
+        "Massage on joints or scalp for relief.",
+        "Use regularly for pain and dandruff relief."
+      ]
+    },
+    {
+      "title": "Honge Leaf Decoction",
+      "image": "images/recipes/honge_decoction.jpg",
+      "ingredients": [
+        "10 honge leaves",
+        "2 cups water"
+      ],
+      "instructions": [
+        "Boil leaves in water for 15 minutes.",
+        "Strain and let cool slightly.",
+        "Drink 1/2 cup daily to reduce skin inflammation."
+      ]
+    }
+ 
+   
+  ],
+
+  "Insulin": [
+    {
+      "title": "Insulin Plant Leaf Tea",
+      "image": "images/recipes/insulin_tea.jpg",
+      "ingredients": [
+        "2 insulin plant leaves",
+        "2 cups water"
+      ],
+      "instructions": [
+        "Boil leaves in water for 5–7 minutes.",
+        "Strain and drink once or twice a day.",
+        "Supports blood sugar control."
+      ]
+    },
+    {
+      "title": "Insulin Leaf Chutney",
+      "image": "images/recipes/insulin_chutney.jpg",
+      "ingredients": [
+        "5 insulin plant leaves",
+        "1 green chili",
+        "1 tbsp grated coconut",
+        "Salt to taste",
+        "1 tsp lemon juice"
+      ],
+      "instructions": [
+        "Grind all ingredients into a paste.",
+        "Serve fresh with rice or dosa."
+      ]
+    },
+    {
+      "title": "Insulin Plant Leaf Powder",
+      "image": "images/recipes/insulin_powder.jpg",
+      "ingredients": [
+        "10–15 insulin leaves"
+      ],
+      "instructions": [
+        "Wash and sun-dry leaves.",
+        "Powder the dried leaves and store in airtight jar.",
+        "Consume 1/2 tsp daily with warm water."
+      ]
+    },
+    {
+      "title": "Insulin Leaf Smoothie",
+      "image": "images/recipes/insulin_smoothie.jpg",
+      "ingredients": [
+        "2 insulin leaves",
+        "1 banana",
+        "1/2 apple",
+        "1 cup yogurt",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Blend all ingredients until smooth.",
+        "Serve immediately for a diabetic-friendly breakfast."
+      ]
+    },
+    {
+      "title": "Insulin Leaf Dosa",
+      "image": "images/recipes/insulin_dosa.jpg",
+      "ingredients": [
+        "1/2 cup dosa batter",
+        "2 insulin plant leaves (chopped)",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Mix chopped leaves with dosa batter.",
+        "Spread on hot tawa and cook both sides.",
+        "Serve hot with chutney."
+      ]
+    }
+   
+  ],
+
+  "Jasmine": [
+    {
+      "title": "Jasmine Tea",
+      "image": "images/recipes/jasmine_tea.jpg",
+      "ingredients": [
+        "1 tbsp dried jasmine flowers or 1 jasmine tea bag",
+        "1 cup hot water",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Boil water and allow it to cool slightly (around 80°C).",
+        "Steep jasmine flowers or tea bag in water for 3–5 minutes.",
+        "Strain and sweeten with honey if desired.",
+        "Serve warm."
+      ]
+    },
+    {
+      "title": "Jasmine Bath Soak",
+      "image": "images/recipes/jasmine_soak.jpg",
+      "ingredients": [
+        "1/2 cup Epsom salt",
+        "1 tbsp dried jasmine petals",
+        "5 drops jasmine essential oil"
+      ],
+      "instructions": [
+        "Mix Epsom salt and jasmine petals in a bowl.",
+        "Add essential oil and stir.",
+        "Add mixture to a warm bath and soak for 20 minutes."
+      ]
+    },
+    {
+      "title": "Jasmine Oil for Skin",
+      "image": "images/recipes/jasmine_oil.jpg",
+      "ingredients": [
+        "1 cup carrier oil (coconut or almond)",
+        "1/4 cup dried jasmine petals"
+      ],
+      "instructions": [
+        "Heat oil and add jasmine petals.",
+        "Simmer on low for 30 minutes.",
+        "Cool, strain, and store in a glass jar.",
+        "Use for massage or as a skin moisturizer."
+      ]
+    },
+    {
+      "title": "Jasmine Face Mist",
+      "image": "images/recipes/jasmine_mist.jpg",
+      "ingredients": [
+        "1/2 cup distilled water",
+        "1 tbsp dried jasmine flowers",
+        "1 tsp witch hazel"
+      ],
+      "instructions": [
+        "Boil water and steep jasmine flowers for 15 minutes.",
+        "Cool and strain.",
+        "Mix in witch hazel and pour into spray bottle.",
+        "Use as a refreshing mist."
+      ]
+    }
+  ],
+
+  "Lemon": [
+    {
+      "title": "Lemon Water Detox",
+      "image": "images/recipes/lemon_detox.jpg",
+      "ingredients": [
+        "1 glass warm water",
+        "1/2 lemon juice",
+        "Pinch of salt"
+      ],
+      "instructions": [
+        "Mix all ingredients together.",
+        "Drink on an empty stomach in the morning for detox."
+      ]
+    },
+    {
+      "title": "Lemon Rice",
+      "image": "images/recipes/lemon_rice.jpg",
+      "ingredients": [
+        "1 cup cooked rice",
+        "1 tsp mustard seeds",
+        "1 tbsp oil",
+        "2 green chilies",
+        "1 tsp turmeric",
+        "Juice of 1 lemon",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Heat oil, splutter mustard seeds.",
+        "Add chilies and turmeric, sauté briefly.",
+        "Add rice and lemon juice.",
+        "Mix well and serve hot."
+      ]
+    },
+    {
+      "title": "Honey Lemon Cough Syrup",
+      "image": "images/recipes/lemon_syrup.jpg",
+      "ingredients": [
+        "2 tbsp lemon juice",
+        "2 tbsp honey",
+        "1/2 tsp ginger juice"
+      ],
+      "instructions": [
+        "Mix all ingredients in a small jar.",
+        "Take 1 tsp 2–3 times a day for relief from cough."
+      ]
+    },
+    {
+      "title": "Lemon Pickle",
+      "image": "images/recipes/lemon_pickle.jpg",
+      "ingredients": [
+        "5 lemons, chopped",
+        "1 tbsp salt",
+        "1 tsp turmeric",
+        "1 tbsp mustard oil",
+        "1 tsp mustard seeds"
+      ],
+      "instructions": [
+        "Mix chopped lemons with salt and turmeric.",
+        "Store in a jar for 3–5 days in sunlight.",
+        "Heat oil, splutter mustard seeds, and pour over pickle.",
+        "Store in airtight jar."
+      ]
+    },
+
+     {
+      "title": "Lemon Face Pack",
+      "image": "images/recipes/lemon_facepack.jpg",
+      "ingredients": [
+        "1 tbsp lemon juice",
+        "1 tbsp honey",
+        "1 tsp turmeric"
+      ],
+      "instructions": [
+        "Mix all ingredients into a smooth paste.",
+        "Apply evenly to the face.",
+        "Leave for 15 minutes and rinse with warm water."
+      ]
+    },
+    {
+      "title": "Lemon Mint Cooler",
+      "image": "images/recipes/lemon_cooler.jpg",
+      "ingredients": [
+        "Juice of 2 lemons",
+        "1 tbsp sugar",
+        "Few mint leaves",
+        "1 glass soda or water",
+        "Ice cubes"
+      ],
+      "instructions": [
+        "Crush mint and mix with lemon juice and sugar.",
+        "Add soda or water and ice.",
+        "Stir well and serve chilled."
+      ]
+    }
+  ],
+
+
+  "Lemon_grass": [
+    {
+      "title": "Lemongrass Tea",
+      "image": "images/recipes/lemongrass_tea.jpg",
+      "ingredients": [
+        "1 stalk fresh lemongrass, chopped",
+        "2 cups water",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Boil lemongrass in water for 10 minutes.",
+        "Strain and add honey if desired.",
+        "Serve hot or cold."
+      ]
+    },
+    {
+      "title": "Lemongrass Soup",
+      "image": "images/recipes/lemongrass_soup.jpg",
+      "ingredients": [
+        "1 stalk lemongrass",
+        "1 chopped onion",
+        "1 tsp ginger",
+        "2 cups vegetable broth",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Sauté onions and ginger.",
+        "Add broth and crushed lemongrass.",
+        "Simmer 15 minutes, strain and serve."
+      ]
+    },
+    {
+      "title": "Lemongrass Oil for Massage",
+      "image": "images/recipes/lemongrass_oil.jpg",
+      "ingredients": [
+        "1 cup coconut oil",
+        "1/4 cup chopped lemongrass"
+      ],
+      "instructions": [
+        "Simmer lemongrass in oil on low heat.",
+        "Cool, strain and use for massage or joint pain."
+      ]
+    },
+    {
+      "title": "Lemongrass Hair Rinse",
+      "image": "images/recipes/lemongrass_rinse.jpg",
+      "ingredients": [
+        "2 cups water",
+        "1 stalk lemongrass"
+      ],
+      "instructions": [
+        "Boil lemongrass in water, cool and strain.",
+        "Use as a final hair rinse after shampoo."
+      ]
+    },
+    {
+      "title": "Lemongrass Inhalation Steam",
+      "image": "images/recipes/lemongrass_inhalation.jpg",
+      "ingredients": [
+        "Water for steam",
+        "2 stalks lemongrass"
+      ],
+      "instructions": [
+        "Boil lemongrass in water.",
+        "Inhale steam for sinus relief and relaxation."
+      ]
+    }
+  ],
+"Mango": [
+  {
+  "title": "Mango Leaves Decoction (Kashayam)",
+  "image": "images/recipes/mango_kashaya.jpg",
+  "ingredients": [
+    "10–12 tender mango leaves (fresh or sun-dried)",
+    "2 cups water",
+    "1/2 tsp black pepper (optional)",
+    "1/2 tsp turmeric powder",
+    "1 tsp honey (optional)"
+  ],
+  "instructions": [
+    "Wash mango leaves thoroughly.",
+    "Boil them in 2 cups of water along with turmeric and black pepper.",
+    "Simmer for 10–12 minutes until water reduces to half.",
+    "Strain the decoction and let it cool slightly.",
+    "Add honey if needed and drink on an empty stomach in the morning."
+  ]
+},
+{
+  "title": "Mango Leaves Herbal Mouthwash",
+  "image": "images/recipes/mango_mouth.jpg",
+  "ingredients": [
+    "8–10 mango leaves",
+    "2 cups water",
+    "1/4 tsp salt (optional)"
+  ],
+  "instructions": [
+    "Boil washed mango leaves in water for 5 to 7 minutes.",
+    "Allow the mixture to cool down to lukewarm temperature.",
+    "Strain the liquid and add a pinch of salt if desired.",
+    "Use as a natural mouth rinse to reduce gum inflammation and strengthen teeth.",
+    "Use 1–2 times daily. Do not swallow."
+  ]
+},
+
+    {
+      "title": "Raw Mango Chutney",
+      "image": "images/recipes/mango_chutney.jpg",
+      "ingredients": [
+        "1 raw mango",
+        "2 green chilies",
+        "Salt to taste",
+        "Few coriander leaves"
+      ],
+      "instructions": [
+        "Grind all ingredients into a fine paste.",
+        "Serve with rice or snacks."
+      ]
+    },
+    {
+      "title": "Mango Lassi",
+      "image": "images/recipes/mango_lassi.jpg",
+      "ingredients": [
+        "1 cup yogurt",
+        "1/2 cup mango pulp",
+        "1 tbsp sugar",
+        "Cardamom (optional)"
+      ],
+      "instructions": [
+        "Blend all ingredients until smooth.",
+        "Serve chilled."
+      ]
+    },
+    {
+      "title": "Mango Pickle",
+      "image": "images/recipes/mango_pickle.jpg",
+      "ingredients": [
+        "2 raw mangoes",
+        "2 tbsp mustard oil",
+        "1 tsp chili powder",
+        "1 tsp turmeric",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Chop mango and mix with spices and oil.",
+        "Store in a jar and sun-dry for 3 days."
+      ]
+    },
+    {
+      "title": "Mango Smoothie",
+      "image": "images/recipes/mango_smoothie.jpg",
+      "ingredients": [
+        "1 ripe mango",
+        "1 cup milk or yogurt",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Blend all ingredients until smooth.",
+        "Serve with ice cubes."
+      ]
+    },
+    {
+      "title": "Mango Face Mask",
+      "image": "images/recipes/mango_facemask.jpg",
+      "ingredients": [
+        "2 tbsp ripe mango pulp",
+        "1 tsp yogurt",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Mix all ingredients and apply to the face.",
+        "Leave for 15 minutes, then rinse."
+      ]
+    },
+    {
+      "title": "Mango Panna (Summer Drink)",
+      "image": "images/recipes/mango_panna.jpg",
+      "ingredients": [
+        "2 raw mangoes",
+        "2 tbsp sugar",
+        "1/2 tsp cumin powder",
+        "Salt and mint leaves"
+      ],
+      "instructions": [
+        "Boil mangoes and extract pulp.",
+        "Blend with sugar, cumin, salt, and mint.",
+        "Dilute and serve chilled."
+      ]
+    }
+  ],
+
+  "Mint": [
+    {
+      "title": "Mint Chutney",
+      "image": "images/recipes/mint_chutney.jpg",
+      "ingredients": [
+        "1 cup fresh mint leaves",
+        "1/2 cup coriander leaves",
+        "1 green chili",
+        "1/2 inch ginger",
+        "Salt to taste",
+        "Juice of half a lemon"
+      ],
+      "instructions": [
+        "Wash mint and coriander leaves thoroughly.",
+        "Grind all ingredients into a smooth paste.",
+        "Add lemon juice and mix well.",
+        "Serve fresh with snacks or meals."
+      ]
+    },
+    {
+      "title": "Mint Tea",
+      "image": "images/recipes/mint_tea.jpg",
+      "ingredients": [
+        "10-15 mint leaves",
+        "2 cups water",
+        "1 tsp honey",
+        "1/2 tsp lemon juice"
+      ],
+      "instructions": [
+        "Boil water in a saucepan.",
+        "Add mint leaves and simmer for 5 minutes.",
+        "Strain the tea, add honey and lemon juice.",
+        "Serve hot."
+      ]
+    },
+    {
+      "title": "Mint Raita",
+      "image": "images/recipes/mint_raita.jpg",
+      "ingredients": [
+        "1 cup yogurt",
+        "2 tbsp finely chopped mint leaves",
+        "Salt to taste",
+        "1/2 tsp cumin powder"
+      ],
+      "instructions": [
+        "Whisk the yogurt until smooth.",
+        "Add mint leaves, salt, and cumin powder.",
+        "Mix well and serve chilled."
+      ]
+    },
+    {
+      "title": "Mint Lemonade",
+      "image": "images/recipes/mint_lemonade.jpg",
+      "ingredients": [
+        "10-12 mint leaves",
+        "Juice of 2 lemons",
+        "2 tbsp sugar",
+        "2 cups water",
+        "Ice cubes"
+      ],
+      "instructions": [
+        "Crush mint leaves with sugar.",
+        "Mix lemon juice and water.",
+        "Combine with crushed mint and serve with ice."
+      ]
+    },
+    {
+      "title": "Mint Pulao",
+      "image": "images/recipes/mint_rice.jpg",
+      "ingredients": [
+        "1 cup basmati rice",
+        "1/2 cup mint leaves",
+        "1 onion sliced",
+        "1 tsp cumin seeds",
+        "1/2 tsp garam masala",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Cook rice separately and keep aside.",
+        "Sauté onions and cumin seeds in oil.",
+        "Add chopped mint leaves and spices.",
+        "Mix with rice and cook for 2-3 minutes."
+      ]
+    }
+  ],
+"Nagadali": [
+    {
+      "title": "Nagadali Herbal Infusion",
+      "image": "images/recipes/nagadali_infusion.jpg",
+      "ingredients": [
+        "1 tsp dried nagadali leaves",
+        "1.5 cups water",
+        "1/2 tsp honey"
+      ],
+      "instructions": [
+        "Boil nagadali leaves in water for 5 minutes.",
+        "Strain and add honey.",
+        "Serve warm."
+      ]
+    },
+   
+   
+    {
+      "title": "Nagadali Oil for Pain Relief",
+      "image": "images/recipes/nagadali_oil.jpg",
+      "ingredients": [
+        "Nagadali leaves",
+        "Coconut oil"
+      ],
+      "instructions": [
+        "Heat coconut oil and add crushed nagadali leaves.",
+        "Simmer for 10 minutes and strain.",
+        "Use for massage."
+      ]
+    }
+   
+  ],
+"Neem": [
+    {
+      "title": "Neem Juice",
+      "image": "images/recipes/neem_juice.jpg",
+      "ingredients": [
+        "10 neem leaves",
+        "1 cup water",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Grind neem leaves with water.",
+        "Strain and add honey.",
+        "Drink on empty stomach."
+      ]
+    },
+    {
+      "title": "Neem Face Pack",
+      "image": "images/recipes/neem_facepack.jpg",
+      "ingredients": [
+        "2 tbsp neem leaf paste",
+        "1 tsp turmeric",
+        "1 tsp yogurt"
+      ],
+      "instructions": [
+        "Mix all ingredients into paste.",
+        "Apply on face and leave for 15 minutes.",
+        "Rinse off with water."
+      ]
+    },
+    {
+      "title": "Neem Hair Oil",
+      "image": "images/recipes/neem_oil.jpg",
+      "ingredients": [
+        "Neem leaves",
+        "Coconut oil"
+      ],
+      "instructions": [
+        "Boil neem leaves in coconut oil.",
+        "Cool and strain the oil.",
+        "Use for scalp massage."
+      ]
+    },
+    {
+      "title": "Neem Bath",
+      "image": "images/recipes/neem_bath.jpg",
+      "ingredients": [
+        "15 neem leaves",
+        "1 bucket hot water"
+      ],
+      "instructions": [
+        "Soak neem leaves in hot water for 15 minutes.",
+        "Use the water for bathing to relieve skin issues."
+      ]
+    },
+    {
+      "title": "Neem Kadha (Herbal Concoction)",
+      "image": "images/recipes/neem_khada.jpg",
+      "ingredients": [
+        "1 tsp neem powder",
+        "2 cups water",
+        "1/2 tsp turmeric",
+        "1/2 tsp black pepper"
+      ],
+      "instructions": [
+        "Boil all ingredients together.",
+        "Simmer until reduced to 1 cup.",
+        "Strain and drink warm."
+      ]
+    }
+  ],
+  "Nithyapushpa": [
+  
+    {
+      "title": "Nithyapushpa Syrup",
+      "image": "images/recipes/nithya_syrup.jpg",
+      "ingredients": [
+        "Flowers of nityapushpa",
+        "Jaggery",
+        "Water"
+      ],
+      "instructions": [
+        "Boil flowers with jaggery and water.",
+        "Strain and store in glass bottle.",
+        "Consume 1 tsp for cough relief."
+      ]
+    },
+    {
+      "title": "Nithyapushpa Face Wash",
+      "image": "images/recipes/nithya_face.jpg",
+      "ingredients": [
+        "Nityapushpa flower paste",
+        "Rose water"
+      ],
+      "instructions": [
+        "Mix both and use as a natural face cleanser."
+      ]
+    },
+    {
+  "title": "Nithyapushpa Leaf Powder (Blood‑Sugar Support)",
+  "image": "images/recipes/nithya_powder.jpg",
+  "ingredients": [
+    "10–12 Nithyapushpa leaves (sun‑dried)",
+    "Water or juice for mixing"
+  ],
+  "instructions": [
+    "Dry the leaves completely in shade.",
+    "Grind into a fine powder using a clean grinder.",
+    "Store in an airtight container.",
+    "Take 1 teaspoon of powder mixed with water or juice on an empty stomach in the morning.",
+    "Helps in managing blood sugar levels and Kapha disorders."
+  ]
+}    
+  ],
+
+
+  "Nooni": [
+    {
+      "title": "Noni Juice",
+      "image": "images/recipes/noni_juice.jpg",
+      "ingredients": [
+        "2 ripe noni fruits",
+        "1 cup water",
+        "1 tsp honey (optional)"
+      ],
+      "instructions": [
+        "Wash and cut noni fruits into pieces.",
+        "Blend with water until smooth.",
+        "Strain the juice and add honey if needed.",
+        "Consume on an empty stomach."
+      ]
+    },
+    {
+      "title": "Noni Tea",
+      "image": "images/recipes/noni_tea.jpg",
+      "ingredients": [
+        "2 tbsp dried noni leaves",
+        "2 cups water",
+        "Honey or lemon (optional)"
+      ],
+      "instructions": [
+        "Boil dried leaves in water for 10 minutes.",
+        "Strain and serve warm.",
+        "Add honey or lemon for flavor."
+      ]
+    },
+    {
+      "title": "Noni Fruit Smoothie",
+      "image": "images/recipes/noni_smoothie.jpg",
+      "ingredients": [
+        "1 ripe noni fruit",
+        "1 banana",
+        "1/2 cup yogurt",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Blend all ingredients until smooth.",
+        "Serve immediately as a nutritious drink."
+      ]
+    },
+    {
+      "title": "Fermented Noni Tonic",
+      "image": "images/recipes/noni_tonic.jpg",
+      "ingredients": [
+        "Ripe noni fruits",
+        "Glass jar with lid"
+      ],
+      "instructions": [
+        "Place ripe noni fruits in a jar and seal.",
+        "Keep in sunlight for 2–4 weeks until it ferments.",
+        "Strain the liquid and store in bottles.",
+        "Consume 1 tbsp daily."
+      ]
+    }
+    
+  ],
+
+  "Pappaya": [
+
+    {
+  "title": "Papaya Leaf Juice (Fresh Extract)",
+  "image": "images/recipes/papaya_leaf.jpg",
+  "ingredients": [
+    "5 to 10 fresh papaya leaves (young to mature)",
+    "1 to 2 cups warm boiled water (cooled)",
+    "Optional: honey or sugar (to taste)",
+    "Optional: a pinch of salt"
+  ],
+  "instructions": [
+    "Wash papaya leaves thoroughly and remove stems.",
+    "Chop leaves into small pieces.",
+    "Blend leaves with warm water until smooth.",
+    "Strain through a sieve or cheesecloth to extract juice.",
+    "Add honey/sugar or salt to improve taste, if desired.",
+    "Refrigerate and shake before serving.",
+    "Drink 25 – 100 ml up to three times a day (under guidance)."
+  ]
+},
+    {
+      "title": "Papaya Smoothie",
+      "image": "images/recipes/papaya_smoothie.jpg",
+      "ingredients": [
+        "1 cup ripe papaya",
+        "1 banana",
+        "1 cup milk or almond milk",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Blend all ingredients until creamy.",
+        "Serve cold as a breakfast or snack smoothie."
+      ]
+    },
+
+     {
+      "title": "Papaya Juice",
+      "image": "images/recipes/papaya_juice.jpg",
+      "ingredients": [
+        "1 cup ripe papaya cubes",
+        "1 cup cold water",
+        "1/2 tsp lime juice",
+        "Sugar or honey as needed"
+      ],
+      "instructions": [
+        "Blend all ingredients until smooth.",
+        "Strain and serve chilled."
+      ]
+    },
+    {
+      "title": "Raw Papaya Salad",
+      "image": "images/recipes/papaya_salad.jpg",
+      "ingredients": [
+        "1 cup grated raw papaya",
+        "1 tbsp lemon juice",
+        "1 chopped green chili",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Mix all ingredients in a bowl.",
+        "Serve fresh with garnish of coriander leaves."
+      ]
+    },
+    {
+      "title": "Papaya Chutney",
+      "image": "images/recipes/papaya_chutney.jpg",
+      "ingredients": [
+        "1 cup raw papaya",
+        "1/2 cup coconut",
+        "1 green chili",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Grind all ingredients together with a little water.",
+        "Serve with idli, dosa, or rice."
+      ]
+    },
+    {
+      "title": "Papaya Curry",
+      "image": "images/recipes/papaya_curry.jpg",
+      "ingredients": [
+        "2 cups raw papaya cubes",
+        "1 onion",
+        "1 tomato",
+        "Spices (turmeric, cumin, chili powder)"
+      ],
+      "instructions": [
+        "Sauté onions and tomatoes with spices.",
+        "Add papaya and water, cook until soft.",
+        "Serve hot with rice or chapati."
+      ]
+    },
+    {
+      "title": "Papaya Face Mask",
+      "image": "images/recipes/papaya_facemask.jpg",
+      "ingredients": [
+        "2 tbsp ripe papaya pulp",
+        "1 tsp honey",
+        "1 tsp lemon juice"
+      ],
+      "instructions": [
+        "Mix all into a paste.",
+        "Apply on the face for 15 minutes.",
+        "Wash off with lukewarm water."
+      ]
+    }
+   
+  ],
+
+
+  "Pepper": [
+    {
+      "title": "Pepper Rasam",
+      "image": "images/recipes/pepper_rasam.jpg",
+      "ingredients": [
+        "1 tsp peppercorns",
+        "1 tsp cumin seeds",
+        "1 garlic clove",
+        "Tamarind pulp",
+        "Salt and jaggery"
+      ],
+      "instructions": [
+        "Crush pepper, cumin, and garlic.",
+        "Boil with tamarind pulp and water.",
+        "Add salt and jaggery to taste.",
+        "Serve hot with rice."
+      ]
+    },
+   
+    {
+      "title": "Pepper Rice",
+      "image": "images/recipes/pepper_rice.jpg",
+      "ingredients": [
+        "1 cup cooked rice",
+        "1 tsp pepper powder",
+        "Mustard seeds, curry leaves, and ghee"
+      ],
+      "instructions": [
+        "Heat ghee, add mustard and curry leaves.",
+        "Add pepper and mix in rice.",
+        "Serve hot with curd."
+      ]
+    }
+  ],
+
+
+  "Pomegranate": [
+    {
+      "title": "Pomegranate Juice",
+      "image": "images/recipes/pomegranate_juice.jpg",
+      "ingredients": [
+        "1 cup pomegranate seeds",
+        "1/2 cup water",
+        "Sugar or honey (optional)"
+      ],
+      "instructions": [
+        "Blend seeds with water.",
+        "Strain and serve fresh."
+      ]
+    },
+    {
+      "title": "Pomegranate Raita",
+      "image": "images/recipes/pomegranate_raita.jpg",
+      "ingredients": [
+        "1 cup curd",
+        "1/2 cup pomegranate seeds",
+        "Salt, cumin powder"
+      ],
+      "instructions": [
+        "Mix curd with pomegranate seeds.",
+        "Add salt and cumin, mix well.",
+        "Serve chilled."
+      ]
+    },
+    {
+      "title": "Pomegranate Chutney",
+      "image": "images/recipes/pomegranate_chutney.jpg",
+      "ingredients": [
+        "1/2 cup pomegranate seeds",
+        "2 tbsp coconut",
+        "1 green chili",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Grind all into a chutney.",
+        "Serve with dosa or chapati."
+      ]
+    },
+    {
+      "title": "Pomegranate Salad",
+      "image": "images/recipes/pomo_salad.jpg",
+      "ingredients": [
+        "1/2 cup pomegranate",
+        "1 cucumber (chopped)",
+        "1 tsp lemon juice",
+        "Mint leaves"
+      ],
+      "instructions": [
+        "Mix all ingredients in a bowl.",
+        "Garnish with mint leaves."
+      ]
+    },
+    {
+      "title": "Pomegranate Syrup",
+      "image": "images/recipes/pomegranate_syrup.jpg",
+      "ingredients": [
+        "2 cups pomegranate juice",
+        "1 cup sugar",
+        "1 tsp lemon juice"
+      ],
+      "instructions": [
+        "Boil all ingredients until it thickens.",
+        "Store in bottles and use for drinks or desserts."
+      ]
+    },
+    {
+      "title": "Pomegranate Face Pack",
+      "image": "images/recipes/pomegranate_facepack.jpg",
+      "ingredients": [
+        "2 tbsp pomegranate juice",
+        "1 tbsp multani mitti",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Mix to form a paste.",
+        "Apply on face for 15–20 minutes.",
+        "Wash off with water."
+      ]
+    }
+  ],
+
+   "Raktachandini": [
+    {
+      "title": "Red Sandalwood Face Pack",
+      "image": "images/recipes/raktachandini_facepack.jpg",
+      "ingredients": [
+        "1 tbsp red sandalwood powder",
+        "1 tbsp rose water",
+        "Few drops of lemon juice"
+      ],
+      "instructions": [
+        "Mix all ingredients into a smooth paste.",
+        "Apply evenly on the face.",
+        "Leave for 15 minutes and rinse with lukewarm water."
+      ]
+    },
+    {
+      "title": "Red Sandalwood Anti-Acne Paste",
+      "image": "images/recipes/raktachandini_acne.jpg",
+      "ingredients": [
+        "1 tsp red sandalwood powder",
+        "1/2 tsp turmeric",
+        "2 tsp milk"
+      ],
+      "instructions": [
+        "Make a thick paste using all ingredients.",
+        "Apply on acne-prone areas.",
+        "Leave for 20 minutes, then rinse."
+      ]
+    },
+
+    {
+  "title": "Raktachandini Kidney-Support Decoction",
+  "image": "images/recipes/raktachandini_decoction.jpg",
+  "ingredients": [
+    "1 tsp Raktachandini bark (coarsely crushed)",
+    "1/2 tsp coriander seeds",
+    "2 cups water"
+  ],
+  "instructions": [
+    "Boil all ingredients until water reduces to 1 cup.",
+    "Strain and drink once daily.",
+    "Supports urinary tract health and reduces inflammation."
+  ]
+}
+  ],
+
+   "Rose": [
+    {
+      "title": "Rose Petal Jam (Gulkand)",
+      "image": "images/recipes/rose_jam.jpg",
+      "ingredients": [
+        "1 cup fresh rose petals",
+        "1/2 cup sugar",
+        "1/4 tsp cardamom powder"
+      ],
+      "instructions": [
+        "Layer rose petals and sugar in a jar.",
+        "Add cardamom powder.",
+        "Keep in sunlight for 7–10 days.",
+        "Stir daily and store in airtight jar."
+      ]
+    },
+    {
+      "title": "Rose Water Toner",
+      "image": "images/recipes/rose_water.jpg",
+      "ingredients": [
+        "1 cup rose petals",
+        "2 cups distilled water"
+      ],
+      "instructions": [
+        "Simmer rose petals in water for 20 minutes.",
+        "Cool and strain into a spray bottle.",
+        "Use as toner or facial mist."
+      ]
+    },
+    {
+      "title": "Rose Petal Tea",
+      "image": "images/recipes/rose_tea.jpg",
+      "ingredients": [
+        "1 tbsp dried rose petals",
+        "1 cup hot water",
+        "Honey (optional)"
+      ],
+      "instructions": [
+        "Add petals to hot water and steep for 5–7 minutes.",
+        "Strain and add honey if desired.",
+        "Serve warm."
+      ]
+    },
+    {
+      "title": "Rose Face Mask for Glow",
+      "image": "images/recipes/rose_face.jpg",
+      "ingredients": [
+        "2 tbsp rose petal paste",
+        "1 tbsp yogurt",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Mix all into a paste.",
+        "Apply on face, leave for 20 mins.",
+        "Rinse with cold water."
+      ]
+    },
+    {
+      "title": "Rose Infused Coconut Oil",
+      "image": "images/recipes/rose_oil.jpg",
+      "ingredients": [
+        "1/2 cup rose petals",
+        "1 cup coconut oil"
+      ],
+      "instructions": [
+        "Heat oil with petals on low for 15–20 minutes.",
+        "Cool, strain and store in bottle.",
+        "Use for hair or massage."
+      ]
+    }
+  ],
+
+  "Sapota": [
+    {
+      "title": "Chikoo Milkshake",
+      "image": "images/recipes/Chikoo_milkshake.jpg",
+      "ingredients": [
+        "2 ripe chikoo (sapota)",
+        "1 cup milk",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Peel and deseed chikoo.",
+        "Blend with milk and honey until smooth.",
+        "Serve chilled."
+      ]
+    },
+    {
+      "title": "Chikoo Ice Cream",
+      "image": "images/recipes/Chikoo_icecream.jpg",
+      "ingredients": [
+        "1 cup chikoo pulp",
+        "1 cup whipped cream",
+        "1/2 cup condensed milk"
+      ],
+      "instructions": [
+        "Blend pulp with condensed milk.",
+        "Fold into whipped cream.",
+        "Freeze for 5–6 hours and serve."
+      ]
+    },
+    {
+      "title": "Chikoo Halwa",
+      "image": "images/recipes/Chikoo_halwa.jpg",
+      "ingredients": [
+        "1 cup chikoo pulp",
+        "1/2 cup sugar",
+        "2 tbsp ghee",
+        "Cardamom powder"
+      ],
+      "instructions": [
+        "Heat ghee, add pulp and cook until thick.",
+        "Add sugar and cardamom, stir till halwa forms.",
+        "Serve warm."
+      ]
+    },
+    {
+      "title": "Chikoo Smoothie",
+      "image": "images/recipes/Chikoo_smoothie.jpg",
+      "ingredients": [
+        "1 chikoo",
+        "1 banana",
+        "1/2 cup yogurt",
+        "Honey to taste"
+      ],
+      "instructions": [
+        "Blend all ingredients.",
+        "Serve chilled for a healthy drink."
+      ]
+    },
+    {
+      "title": "Chikoo Oats Porridge",
+      "image": "images/recipes/Chikoo_oots.jpg",
+      "ingredients": [
+        "1/2 cup oats",
+        "1/2 cup milk",
+        "1/2 chikoo (mashed)",
+        "Cinnamon, honey"
+      ],
+      "instructions": [
+        "Cook oats in milk.",
+        "Add mashed chikoo, cinnamon, and honey.",
+        "Stir well and serve warm."
+      ]
+    }
+  ],
+
+"Tulasi": [
+    {
+      "title": "Tulsi Tea",
+      "image": "images/recipes/tulasi_tea.jpg",
+      "ingredients": [
+        "10 tulsi leaves",
+        "1 cup water",
+        "1 tsp honey"
+      ],
+      "instructions": [
+        "Boil leaves in water for 5 to 7 minutes.",
+        "Strain and add honey.",
+        "Serve warm."
+      ]
+    },
+    {
+      "title": "Tulsi Kadha (Immunity Drink)",
+      "image": "images/recipes/tulasi_kadha.jpg",
+      "ingredients": [
+        "10 tulsi leaves",
+        "1 inch ginger",
+        "1/2 tsp black pepper",
+        "2 cups water"
+      ],
+      "instructions": [
+        "Boil all in water till it reduces to half.",
+        "Strain and serve hot."
+      ]
+    },
+    {
+      "title": "Tulsi Face Pack",
+      "image": "images/recipes/tulasi_facepack.jpg",
+      "ingredients": [
+        "Tulsi leaf paste",
+        "1 tbsp sandalwood powder",
+        "Rose water"
+      ],
+      "instructions": [
+        "Mix ingredients into a smooth paste.",
+        "Apply on face for 15 mins.",
+        "Rinse with water."
+      ]
+    },
+    {
+      "title": "Tulsi Honey Cough Syrup",
+      "image": "images/recipes/tulasi_syrup.jpg",
+      "ingredients": [
+        "Tulsi juice (1 tbsp)",
+        "1 tbsp honey",
+        "A pinch of turmeric"
+      ],
+      "instructions": [
+        "Mix all and consume twice daily.",
+        "Effective for cough and sore throat."
+      ]
+    },
+    {
+      "title": "Tulsi Hair Rinse",
+      "image": "images/recipes/tulasi_rinse.jpg",
+      "ingredients": [
+        "Boiled tulsi leaves water",
+        "Few drops of lemon juice"
+      ],
+      "instructions": [
+        "After shampooing, rinse hair with this mixture.",
+        "Prevents dandruff and promotes growth."
+      ]
+    }
+  ],
+"Wood_sorel": [
+    {
+      "title": "Wood Sorrel Chutney",
+      "image": "images/recipes/woodsorrel_chutney.jpg",
+      "ingredients": [
+        "1 cup wood sorrel leaves",
+        "1 green chili",
+        "1 tsp coconut",
+        "Salt, tamarind, cumin"
+      ],
+      "instructions": [
+        "Grind all ingredients to fine paste.",
+        "Serve with rice or dosa."
+      ]
+    },
+    {
+      "title": "Wood Sorrel Juice",
+      "image": "images/recipes/woodsorrel_juice.jpg",
+      "ingredients": [
+        "1/2 cup sorrel leaves",
+        "1/2 tsp ginger",
+        "1 cup water",
+        "Salt to taste"
+      ],
+      "instructions": [
+        "Blend and strain mixture.",
+        "Drink as cooling detox beverage."
+      ]
+    },
+    {
+      "title": "Wood Sorrel Rasam",
+      "image": "images/recipes/woodsorrel_rasam.jpg",
+      "ingredients": [
+        "Sorrel leaves",
+        "Tomato",
+        "Tamarind",
+        "Spices"
+      ],
+      "instructions": [
+        "Prepare rasam using usual method with sorrel leaves.",
+        "Serve hot with rice."
+      ]
+    },
+    {
+      "title": "Wood Sorrel Soup",
+      "image": "images/recipes/woodsorrel_soup.jpg",
+      "ingredients": [
+        "Chopped sorrel leaves",
+        "Onion, garlic, spices",
+        "1 tsp olive oil",
+        "Vegetable stock"
+      ],
+      "instructions": [
+        "Sauté onion, garlic, add sorrel.",
+        "Pour stock and simmer 10 mins.",
+        "Blend and serve warm."
+      ]
+    }
+ 
+  ]
+}
+
+
+
+
+
+

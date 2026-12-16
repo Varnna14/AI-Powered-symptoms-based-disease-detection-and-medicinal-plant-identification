@@ -1,0 +1,1796 @@
+{
+  "Aloevera": {
+    "common_name": "Aloe Vera",
+    "family": "Asphodelaceae",
+    "uses": [
+      "Heals burns and wounds",
+      "Moisturizes skin and treats dryness",
+      "Reduces acne and blemishes",
+      "Improves digestion",
+      "Relieves constipation",
+      "Boosts immunity",
+      "Anti-inflammatory agent",
+      "Supports oral health (gums)",
+      "Treats dandruff and scalp itch",
+      "Helps regulate blood sugar"
+    ],
+    "safety": "Generally safe for external use; oral consumption should be moderate. Avoid during pregnancy, kidney disorders, or on laxative medications.",
+    "diseases": [
+      {
+        "image": "images/diseases/aloe1.jpg",
+        "name": "Burns & Wounds",
+        "description": "Apply fresh Aloe Vera gel 2‑3 times daily to soothe, hydrate, and speed wound healing."
+      },
+      {
+        "image": "images/diseases/aloe2.jpg",
+        "name": "Acne & Blemishes",
+        "description": "Use as a topical gel or cleanser overnight to reduce inflammation and prevent breakouts."
+      },
+      {
+        "image": "images/diseases/aloe3.jpg",
+        "name": "Dandruff",
+        "description": "Massage gel into scalp, leave 30 min, then rinse to reduce flakiness and itch."
+      },
+      {
+        "image": "images/diseases/aloe4.jpg",
+        "name": "Constipation",
+        "description": "Drink 10–20 ml Aloe Vera juice on empty stomach to relieve constipation."
+      },
+      {
+        "image": "images/diseases/aloe5.jpg",
+        "name": "Gum Inflammation",
+        "description": "Use as mouthwash or rub gel on gums to reduce bleeding and swelling."
+      }
+    ]
+  },
+
+  "Amla": {
+    "common_name": "Indian Gooseberry",
+    "family": "Phyllanthaceae",
+    "uses": [
+      "Rich source of vitamin C",
+      "Boosts immunity",
+      "Improves digestion",
+      "Supports hair growth",
+      "Enhances skin complexion",
+      "Promotes weight management",
+      "Balances blood sugar",
+      "Improves vision",
+      "Supports heart health",
+      "Acts as an antioxidant"
+    ],
+    "safety": "Generally safe; may cause digestive upset in sensitive individuals. Avoid excessive doses during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/amla1.jpg",
+        "name": "Common Cold & Flu",
+        "description": "Drink Amla juice with honey daily to boost immunity and relieve symptoms."
+      },
+      {
+        "image": "images/diseases/amla2.jpg",
+        "name": "Hair Loss",
+        "description": "Apply Amla oil to scalp weekly to strengthen roots and reduce shedding."
+      },
+      {
+        "image": "images/diseases/amla3.jpg",
+        "name": "Acidity & Heartburn",
+        "description": "Consume 1 tsp Amla powder with warm water before meals to balance stomach acids."
+      },
+      {
+        "image": "images/diseases/amla4.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Take Amla extract or juice daily under supervision to regulate blood sugar."
+      },
+      {
+        "image": "images/diseases/amla5.jpg",
+        "name": "Constipation",
+        "description": "Eat fresh Amla or drink juice to stimulate digestion and bowel movements."
+      }
+    ]
+  },
+
+  "Amruta_Balli": {
+    "common_name": "Coccinia Indica",
+    "family": "Cucurbitaceae",
+    "uses": [
+      "Antidiabetic properties",
+      "Improves digestion",
+      "Supports liver function",
+      "Reduces joint pain",
+      "Enhances kidney health",
+      "Anti-inflammatory",
+      "Aids weight control",
+      "Improves immunity",
+      "Helps respiratory health",
+      "Antioxidant benefits"
+    ],
+    "safety": "Generally safe; avoid excessive raw consumption. If diabetic, monitor blood sugar levels.",
+    "diseases": [
+      {
+        "image": "images/diseases/amr1.jpg",
+        "name": "Diabetes (Type 2)",
+        "description": "Drink cooked juice or decoction twice daily to help lower blood glucose."
+      },
+      {
+        "image": "images/diseases/amr2.jpg",
+        "name": "Liver Disorders",
+        "description": "Take a warm decoction to support detoxification and liver function."
+      },
+      {
+        "image": "images/diseases/amr3.jpg",
+        "name": "Kidney Stones",
+        "description": "Consume clarified juice daily to prevent stone formation."
+      },
+      {
+        "image": "images/diseases/amr4.jpg",
+        "name": "Joint Pain / Arthritis",
+        "description": "Use in herbal poultice or as decoction to relieve pain and swelling."
+      },
+      {
+        "image": "images/diseases/amr5.jpg",
+        "name": "Bronchitis & Asthma",
+        "description": "Inhale steam boiled with leaves or ingest decoction to ease breathing."
+      }
+    ]
+  },
+
+  "Arali": {
+    "common_name": "Ficus Racemosa",
+    "family": "Moraceae",
+    "uses": [
+      "Treats diarrhea",
+      "Helps respiratory issues",
+      "Promotes skin healing",
+      "Alleviates menstrual pain",
+      "Controls diabetes",
+      "Supports wound healing",
+      "Act as antidiarrheal",
+      "Used for bronchitis",
+      "Boosts immunity",
+      "Supports oral health"
+    ],
+    "safety": "Safe in moderate amounts. Avoid if allergic to figs or latex sensitivity.",
+    "diseases": [
+      {
+        "image": "images/diseases/arali1.jpg",
+        "name": "Diarrhea",
+        "description": "Boil bark extract; drink small doses to stop loose stools."
+      },
+      {
+        "image": "images/diseases/arali2.jpg",
+        "name": "Bronchitis",
+        "description": "Inhale steam from boiled leaves to ease mucous and coughing."
+      },
+      {
+        "image": "images/diseases/arali3.jpg",
+        "name": "Skin Rashes",
+        "description": "Apply bark paste topically to soothe inflammation and heal skin."
+      },
+      {
+        "image": "images/diseases/arali4.jpg",
+        "name": "Menstrual Pain",
+        "description": "Drink decoction made from bark to relieve cramps."
+      },
+      {
+        "image": "images/diseases/arali5.jpg",
+        "name": "Mouth Ulcers",
+        "description": "Use bark extract as mouthwash to accelerate healing."
+      }
+    ]
+  },
+
+  "Ashoka": {
+    "common_name": "Saraca Asoca",
+    "family": "Caesalpiniaceae",
+    "uses": [
+      "Supports women’s reproductive health",
+      "Helps treat bleeding disorders",
+      "Relieves menstrual pain",
+      "Antioxidant activity",
+      "Anti-inflammatory",
+      "Supports uterine tone",
+      "Relief in dysmenorrhea",
+      "Cools body heat",
+      "Helps treat diarrhea",
+      "Skin healing"
+    ],
+    "safety": "Use cautiously during pregnancy. Avoid high doses if on blood thinners.",
+    "diseases": [
+      {
+        "image": "images/diseases/ask1.jpg",
+        "name": "Dysmenorrhea",
+        "description": "Drink decoction of bark daily during menses to ease cramps."
+      },
+      {
+        "image": "images/diseases/ask2.jpg",
+        "name": "Menorrhagia",
+        "description": "Consume bark extract to reduce excessive uterine bleeding."
+      },
+      {
+        "image": "images/diseases/ask3.jpg",
+        "name": "Skin Wounds",
+        "description": "Apply paste of bark to wounds to speed healing."
+      }, 
+      {
+        "image": "images/diseases/ask4.jpg",
+        "name": "Diarrhea",
+        "description": "Take bark decoction to control loose stools."
+      },
+      {
+        "image": "images/diseases/ask5.jpg",
+        "name": "Inflammation",
+        "description": "Use Ashoka bark decoction to reduce internal inflammation."
+      }
+    ]
+  },
+
+  "Ashwagandha": {
+    "common_name": "Withania Somnifera",
+    "family": "Solanaceae",
+    "uses": [
+      "Reduces stress and anxiety",
+      "Improves sleep quality",
+      "Boosts immunity",
+      "Enhances strength and stamina",
+      "Supports cognitive function",
+      "Helps manage blood sugar",
+      "Anti-inflammatory",
+      "Supports thyroid health",
+      "Increases fertility",
+      "Improves muscle recovery"
+    ],
+    "safety": "Generally safe; may cause drowsiness. Avoid in pregnancy, autoimmune conditions, or when on thyroid/blood pressure meds.",
+    "diseases": [
+      {
+        "image": "images/diseases/ash1.jpg",
+        "name": "Stress & Anxiety",
+        "description": "Take 300 to 500mg standardized extract twice daily to calm mind and reduce cortisol."
+      },
+      {
+        "image": "images/diseases/ash2.jpg",
+        "name": "Insomnia",
+        "description": "Consume half tsp powder in warm milk before bed to improve sleep."
+      },
+      {
+        "image": "images/diseases/ash3.jpg",
+        "name": "Arthritis & Joint Pain",
+        "description": "Use extract or powder daily to lower inflammation and improve mobility."
+      },
+      {
+        "image": "images/diseases/ash4.jpg",
+        "name": "Cognitive Decline",
+        "description": "Take long term supplement form to support memory and concentration."
+      },
+      {
+        "image": "images/diseases/ash5.jpg",
+        "name": "Chronic Fatigue",
+        "description": "Use daily tonics or teas to enhance energy and reduce fatigue."
+      }
+    ]
+  },
+
+  "Avacado": {
+    "common_name": "Avocado",
+    "family": "Lauraceae",
+    "uses": [
+      "Rich in healthy fats",
+      "Supports heart health",
+      "Aids digestion",
+      "Improves skin hydration",
+      "Promotes hair strength",
+      "Helps weight management",
+      "Supports vision (lutein)",
+      "Anti-inflammatory",
+      "Rich in potassium",
+      "Boosts nutrient absorption"
+    ],
+    "safety": "Generally safe. Monitor calorie intake; people with latex allergy may react.",
+    "diseases": [
+      {
+        "image": "images/diseases/alo1.jpg",
+        "name": "High Cholesterol",
+        "description": "Eat half an avocado daily to lower LDL and raise HDL levels."
+      },
+      {
+        "image": "images/diseases/alo2.jpg",
+        "name": "Constipation",
+        "description": "Include avocado in meals for fiber to aid bowel movements."
+      },
+      {
+        "image": "images/diseases/alo3.jpg",
+        "name": "Eczema & Dry Skin",
+        "description": "Use avocado oil topically or eat fruit to nourish skin and reduce dryness."
+      },
+      {
+        "image": "images/diseases/alo4.jpg",
+        "name": "Vision Disorders",
+        "description": "Consume fruit to support retinal health via lutein and zeaxanthin."
+      },
+      {
+        "image": "images/diseases/alo5.jpg",
+        "name": "Overweight / Obesity",
+        "description": "Replace saturated fats with avocado to aid healthy weight management."
+      }
+    ]
+  },
+
+  "Bamboo": {
+    "common_name": "Bamboo",
+    "family": "Poaceae",
+    "uses": [
+      "Anti-inflammatory",
+      "Bone health support",
+      "Rich in silica for skin/hair",
+      "Antioxidant",
+      "Aids respiratory health",
+      "Supports digestion",
+      "Promotes weight loss",
+      "Detoxification",
+      "Natural antibacterial",
+      "Aids wound healing"
+    ],
+    "safety": "Generally safe; excessive, prolonged use may irritate stomach.",
+    "diseases": [
+      {
+        "image": "images/diseases/bam1.jpg",
+        "name": "Osteoporosis",
+        "description": "Drink bamboo leaf decoction regularly to support bone density."
+      },
+      {
+        "image": "images/diseases/bam2.jpg",
+        "name": "Chronic Cough",
+        "description": "Use bamboo sap or juice in warm water to soothe the throat."
+      },
+      {
+        "image": "images/diseases/bam3.jpg",
+        "name": "Skin Inflammation",
+        "description": "Apply bamboo extract topically to reduce redness and swelling."
+      },
+      {
+        "image": "images/diseases/bam4.jpg",
+        "name": "Indigestion",
+        "description": "Take bamboo shoot soup to improve gut motility."
+      },
+      {
+        "image": "images/diseases/bam5.jpg",
+        "name": "Bacterial Skin Infection",
+        "description": "Use bamboo charcoal poultice to draw out toxins and bacteria."
+      }
+    ]
+  },
+  "Basale": {
+    "common_name": "Colocasia leaves",
+    "family": "Araceae",
+    "uses": [
+      "Rich in fiber",
+      "Supports digestion",
+      "Rich in antioxidants",
+      "Promotes healthy vision",
+      "Boosts immune system",
+      "Lowers cholesterol",
+      "Helps weight management",
+      "Supports bone health",
+      "Skin nourishment",
+      "Anti-inflammatory"
+    ],
+    "safety": "Remove oxalates by proper cooking; raw leaves can irritate skin/eyes.",
+    "diseases": [
+      {
+        "image": "images/diseases/basale1.jpg",
+        "name": "Dysentery",
+        "description": "Drink cooked soup of Basale leaves to soothe inflammation in gut."
+      },
+      {
+        "image": "images/diseases/basale2.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Take steamed leaf extract to help regulate blood sugar levels."
+      },
+      {
+        "image": "images/diseases/basale3.jpg",
+        "name": "Anemia",
+        "description": "Boil and consume soup; high iron content helps increase hemoglobin."
+      },
+      {
+        "image": "images/diseases/basale4.jpg",
+        "name": "Minor Burns",
+        "description": "Apply cooled poultice of cooked leaves to soothe burns."
+      },
+      {
+        "image": "images/diseases/basale5.jpg",
+        "name": "Joint Inflammation",
+        "description": "Use leaves in topical poultice to relieve arthritic joints."
+      }
+    ]
+  },
+  "Betel": {
+    "common_name": "Betel Leaf",
+    "family": "Piperaceae",
+    "uses": [
+      "Antimicrobial",
+      "Digestive stimulant",
+      "Anti-inflammatory",
+      "Oral health aid",
+      "Relieves headaches",
+      "Boosts immunity",
+      "Rich in antioxidants",
+      "Supports respiratory health",
+      "Anti-diabetic",
+      "Skin healing"
+    ],
+    "safety": "Generally safe in small amounts; avoid during pregnancy and with blood thinners.",
+    "diseases": [
+      {
+        "image": "images/diseases/betel1.jpg",
+        "name": "Toothache & Gum Pain",
+        "description": "Chew a fresh leaf or apply extract to alleviate oral pain."
+      },
+      {
+        "image": "images/diseases/betel2.jpg",
+        "name": "Headache",
+        "description": "Rub leaf juice on forehead for relief."
+      },
+      {
+        "image": "images/diseases/betel3.jpg",
+        "name": "Bad Breath",
+        "description": "Chewing fresh leaf freshens breath and kills oral bacteria."
+      },
+      {
+        "image": "images/diseases/betel4.jpg",
+        "name": "Minor Wounds",
+        "description": "Apply leaf paste to clean wound to prevent infection."
+      },
+      {
+        "image": "images/diseases/betel5.jpg",
+        "name": "Stomach Ulcers",
+        "description": "Drink decoction of leaves to soothe ulcerated tissue."
+      }
+    ]
+  },
+
+  "Betel_Nut": {
+    "common_name": "Areca Nut",
+    "family": "Arecaceae",
+    "uses": [
+      "Digestive aid",
+      "Carminative",
+      "Parasite removal",
+      "Stimulates saliva",
+      "Mild stimulant",
+      "Helps with constipation",
+      "Relieves bloating",
+      "Rich in antioxidants",
+      "Aids in anti-parasitic therapy",
+      "Boosts energy"
+    ],
+    "safety": "Not recommended for regular use; carcinogenic risk; discouraged by WHO.",
+    "diseases": [
+      {
+        "image": "images/diseases/beteln1.jpg",
+        "name": "Constipation",
+        "description": "Take a small dose of powdered nut to ease bowel movements."
+      },
+      {
+        "image": "images/diseases/beteln2.jpg",
+        "name": "Intestinal Parasites",
+        "description": "Chew raw nut under supervision for anthelmintic effect."
+      },
+      {
+        "image": "images/diseases/beteln3.jpg",
+        "name": "Dry Mouth",
+        "description": "Chew nut for saliva stimulation."
+      },
+      {
+        "image": "images/diseases/beteln4.jpg",
+        "name": "Indigestion",
+        "description": "Use in small doses with betel leaf to digest fatty foods."
+      },
+      {
+        "image": "images/diseases/beteln5.jpg",
+        "name": "Fatigue",
+        "description": "Take small chew to boost energy levels."
+      }
+    ]
+  },
+
+  "Brahmi": {
+    "common_name": "Bacopa Monnieri",
+    "family": "Plantaginaceae",
+    "uses": [
+      "Enhances memory",
+      "Reduces anxiety",
+      "Supports cognitive health",
+      "Anti-inflammatory",
+      "Antioxidant",
+      "Helps epilepsy",
+      "Supports thyroid health",
+      "Aids digestion",
+      "Supports liver function",
+      "Improves attention"
+    ],
+    "safety": "Generally safe; may cause mild stomach upset; avoid sedatives.",
+    "diseases": [
+      {
+        "image": "images/diseases/br1.jpg",
+        "name": "Cognitive Decline / Alzheimer's",
+        "description": "Take Brahmi extract regularly to enhance memory and reduce cognitive loss."
+      },
+      {
+        "image": "images/diseases/br2.jpg",
+        "name": "Anxiety Disorders",
+        "description": "Drink Brahmi tea twice daily to calm the nervous system."
+      },
+      {
+        "image": "images/diseases/br3.jpg",
+        "name": "Epilepsy",
+        "description": "Use standardized extract under medical supervision to reduce seizure frequency."
+      },
+      {
+        "image": "images/diseases/br4.jpg",
+        "name": "Liver Toxicity",
+        "description": "Take decoction to support detox and liver protection."
+      },
+      {
+        "image": "images/diseases/br5.jpg",
+        "name": "ADHD / Focus Issues",
+        "description": "Use supplement in kids under supervision to enhance attention."
+      }
+    ]
+  },
+
+  "Castor": {
+    "common_name": "Castor",
+    "family": "Euphorbiaceae",
+    "uses": [
+      "Acts as a powerful natural laxative",
+      "Helps treat constipation",
+      "Used for arthritis and joint pain relief",
+      "Stimulates hair growth",
+      "Moisturizes dry skin",
+      "Used in wound healing and reducing inflammation",
+      "Treats dandruff and scalp infections",
+      "Induces labor (traditional use under supervision)",
+      "Improves immunity due to ricinoleic acid",
+      "Reduces acne due to antibacterial properties"
+    ],
+    "safety": "Use castor oil externally or in small internal doses only under guidance. Seeds are highly toxic if chewed or ingested raw due to ricin content.",
+    "diseases": [
+      {
+        "image": "images/diseases/cas1.jpg",
+        "name": "Constipation",
+        "description": "Consume a teaspoon of castor oil with warm water on an empty stomach as a natural laxative. Use occasionally, not daily."
+      },
+      {
+        "image": "images/diseases/cas2.jpg",
+        "name": "Joint Pain & Arthritis",
+        "description": "Massage warm castor oil on affected joints or combine with turmeric to reduce pain and inflammation."
+      },
+      {
+        "image": "images/diseases/cas3.jpg",
+        "name": "Hair Loss & Scalp Infections",
+        "description": "Apply castor oil on scalp regularly to stimulate hair follicles and reduce dandruff or fungal growth."
+      },
+      {
+        "image": "images/diseases/cas4.jpg",
+        "name": "Acne & Skin Infections",
+        "description": "Dab castor oil on acne-affected areas at night to reduce inflammation due to its antimicrobial properties."
+      },
+      {
+        "image": "images/diseases/cas5.jpg",
+        "name": "Wounds & Minor Burns",
+        "description": "Apply a small amount of castor oil on wounds to keep the area moist, reduce pain, and promote healing."
+      }
+    ]
+  },
+
+  "Curry_Leaf": {
+    "common_name": "Curry Leaf",
+    "family": "Rutaceae",
+    "uses": [
+      "Enhances digestion",
+      "Helps control blood sugar",
+      "Promotes hair health",
+      "Rich in antioxidants",
+      "Supports weight loss",
+      "Reduces cholesterol",
+      "Anti-inflammatory",
+      "Improves eyesight",
+      "Skin nourishment",
+      "Oral health support"
+    ],
+    "safety": "Generally safe; avoid excessive use during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/curry1.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Boil leaves, drink decoction twice daily to help regulate blood sugar."
+      },
+      {
+        "image": "images/diseases/curry2.jpg",
+        "name": "Indigestion & Nausea",
+        "description": "Chew fresh leaves or drink tea to soothe the stomach."
+      },
+      {
+        "image": "images/diseases/curry3.jpg",
+        "name": "Hair Loss",
+        "description": "Apply curry leaf oil on scalp twice a week to strengthen hair roots."
+      },
+      {
+        "image": "images/diseases/curry4.jpg",
+        "name": "High Cholesterol",
+        "description": "Consume powdered leaves with warm water to lower LDL levels."
+      },
+      {
+        "image": "images/diseases/curry5.jpg",
+        "name": "Acne & Skin Blemishes",
+        "description": "Apply paste of leaves mixed with turmeric to inflamed skin."
+      }
+    ]
+  },
+
+  "Doddapatre": {
+    "common_name": "Coleus amboinicus",
+    "family": "Lamiaceae",
+    "uses": [
+      "Treats cough and cold",
+      "Relieves headache",
+      "Aids digestion",
+      "Anti-inflammatory",
+      "Relieves nausea",
+      "Skin healer",
+      "Promotes respiratory health",
+      "Reduces fever",
+      "Muscle relaxant",
+      "Boosts immunity"
+    ],
+    "safety": "Use in moderation; possible skin irritation in sensitive individuals.",
+    "diseases": [
+      {
+        "image": "images/diseases/dodd1.jpg",
+        "name": "Cough & Common Cold",
+        "description": "Chew leaves or inhale steam from boiled leaves to relieve congestion."
+      },
+      {
+        "image": "images/diseases/dodd2.jpg",
+        "name": "Headache",
+        "description": "Apply crushed leaf paste to temples to ease tension."
+      },
+      {
+        "image": "images/diseases/dodd3.jpg",
+        "name": "Indigestion",
+        "description": "Drink tea made from leaves after meals to improve digestion."
+      },
+      {
+        "image": "images/diseases/dodd4.jpg",
+        "name": "Skin Irritation",
+        "description": "Apply crushed leaves on rashes to reduce itching."
+      },
+      {
+        "image": "images/diseases/dodd5.jpg",
+        "name": "Low-grade Fever",
+        "description": "Drink decoction of leaves to gently reduce body temperature."
+      }
+    ]
+  },
+  "Ekka": {
+    "common_name": "Ficus racemosa (cluster fig)",
+    "family": "Moraceae",
+    "uses": [
+      "Treats diarrhea",
+      "Helps with diabetes",
+      "Skin healer",
+      "Anti-inflammatory",
+      "Oral health",
+      "Antioxidant",
+      "Improves digestion",
+      "Pain reliever",
+      "Wound healing",
+      "Supports respiratory health"
+    ],
+    "safety": "Avoid if allergic to fig; use cautiously during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/ekka1.jpg",
+        "name": "Diarrhea",
+        "description": "Drink bark decoction to control loose stools."
+      },
+      {
+        "image": "images/diseases/ekka2.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Consume leaf water regularly to help manage blood sugar."
+      },
+      {
+        "image": "images/diseases/ekka3.jpg",
+        "name": "Minor Wounds",
+        "description": "Apply bark paste on wounds to speed up healing."
+      },
+      {
+        "image": "images/diseases/ekka4.jpg",
+        "name": "Mouth Ulcers",
+        "description": "Use bark extract as a mouthwash to soothe ulcers."
+      },
+      {
+        "image": "images/diseases/ekka5.jpg",
+        "name": "Cough & Asthma",
+        "description": "Drink bark decoction or inhale steam to ease symptoms."
+      }
+    ]
+  },
+  "Ganike": {
+    "common_name": "Piper betle Varieties",
+    "family": "Piperaceae",
+    "uses": [
+      "Oral health",
+      "Digestive aid",
+      "Antimicrobial",
+      "Relieves headaches",
+      "Freshens breath",
+      "Anti-inflammatory",
+      "Boosts immunity",
+      "Supports respiratory health",
+      "Helps indigestion",
+      "Skin healing"
+    ],
+    "safety": "Use in moderation; avoid during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/gani1.jpg",
+        "name": "Toothache",
+        "description": "Chew leaf to relieve pain and reduce microbial load."
+      },
+      {
+        "image": "images/diseases/gani2.jpg",
+        "name": "Bad Breath",
+        "description": "Chewing fresh leaves freshens breath naturally."
+      },
+      {
+        "image": "images/diseases/gani3.jpg",
+        "name": "Headache",
+        "description": "Rub leaf juice on temples for quick relief."
+      },
+      {
+        "image": "images/diseases/gani4.jpg",
+        "name": "Minor Wounds",
+        "description": "Apply leaf paste to clean wound to prevent infection."
+      },
+      {
+        "image": "images/diseases/gani5.jpg",
+        "name": "Indigestion",
+        "description": "Drink leaf infusion after meals to aid digestion."
+      }
+    ]
+  },
+  "Gauva": {
+    "common_name": "Guava",
+    "family": "Myrtaceae",
+    "uses": [
+      "Rich in vitamin C",
+      "Supports digestion",
+      "Anti-diarrheal",
+      "Skin health",
+      "Oral health",
+      "Rich in antioxidants",
+      "Helps weight management",
+      "Reduces cholesterol",
+      "Anti-inflammatory",
+      "Immune booster"
+    ],
+    "safety": "Generally safe; seeds may cause digestive disturbance if overconsumed.",
+    "diseases": [
+      {
+        "image": "images/diseases/guava1.jpg",
+        "name": "Diarrhea",
+        "description": "Chew boiled leaves or drink decoction to help stop diarrhea."
+      },
+      {
+        "image": "images/diseases/guava2.jpg",
+        "name": "Constipation",
+        "description": "Eat ripe fruit or drink juice to promote bowel movements."
+      },
+      {
+        "image": "images/diseases/guava3.jpg",
+        "name": "Mouth Ulcers",
+        "description": "Use leaf extract as mouthwash to relieve soreness."
+      },
+      {
+        "image": "images/diseases/guava4.jpg",
+        "name": "Cough & Cold",
+        "description": "Drink guava leaf tea to ease respiratory symptoms."
+      },
+      {
+        "image": "images/diseases/guava5.jpg",
+        "name": "Acne & Skin Blemishes",
+        "description": "Apply leaf paste on affected areas to reduce breakouts."
+      }
+    ]
+  },
+  "Geranium": {
+    "common_name": "Geranium",
+    "family": "Geraniaceae",
+    "uses": [
+      "Aromatherapy calming",
+      "Skin tonic",
+      "Anti-inflammatory",
+      "Antiseptic",
+      "Mood enhancer",
+      "Rich in antioxidants",
+      "Supports wound healing",
+      "Reduces oiliness of skin",
+      "Menstrual pain relief",
+      "Boosts immunity"
+    ],
+    "safety": "Generally safe; essential oil may cause skin sensitivity—dilute before use.",
+    "diseases": [
+      {
+        "image": "images/diseases/ger1.jpg",
+        "name": "Stress & Anxiety",
+        "description": "Inhale geranium oil or drink mild decoction for calming effect."
+      },
+      {
+        "image": "images/diseases/ger2.jpg",
+        "name": "Oily Skin & Acne",
+        "description": "Apply diluted oil topically to balance sebum production."
+      },
+      {
+        "image": "images/diseases/ger3.jpg",
+        "name": "Skin Cysts",
+        "description": "Use infused paste or diluted oil to reduce inflammation."
+      },
+      {
+        "image": "images/diseases/ger4.jpg",
+        "name": "Minor Wound Healing",
+        "description": "Apply diluted essence to speed healing."
+      },
+      {
+        "image": "images/diseases/ger5.jpg",
+        "name": "Headache",
+        "description": "Inhale geranium aroma or apply diluted oil to temples."
+      }
+    ]
+  },
+
+  "Henna": {
+    "common_name": "Henna",
+    "family": "Lythraceae",
+    "uses": [
+      "Natural hair conditioner",
+      "Cools skin",
+      "Antifungal",
+      "Antiseptic",
+      "Relieves headaches",
+      "Promotes nail health",
+      "Soothes burns",
+      "Anti-inflammatory",
+      "Reduces dandruff",
+      "Safe body art dye"
+    ],
+    "safety": "Generally safe; avoid black henna (can cause allergic reactions).",
+    "diseases": [
+      {
+        "image": "images/diseases/henna1.jpg",
+        "name": "Dandruff",
+        "description": "Apply henna paste on scalp to reduce flaking and itch."
+      },
+      {
+        "image": "images/diseases/henna2.jpg",
+        "name": "Weak Hair",
+        "description": "Use henna mask to strengthen hair shafts."
+      },
+      {
+        "image": "images/diseases/henna3.jpg",
+        "name": "Minor Burns",
+        "description": "Apply cooled henna paste to soothe burn areas."
+      },
+      {
+        "image": "images/diseases/henna4.jpg",
+        "name": "Fungal Nail Infection",
+        "description": "Apply powder paste topically to infected nails."
+      },
+      {
+        "image": "images/diseases/henna5.jpg",
+        "name": "Headache Relief",
+        "description": "Apply henna-infused oil to forehead to ease pain."
+      }
+    ]
+  },
+  "Hibiscus": {
+    "common_name": "Hibiscus",
+    "family": "Malvaceae",
+    "uses": [
+      "Lowers blood pressure",
+      "Supports liver health",
+      "Rich antioxidant",
+      "Anti-inflammatory",
+      "Helps weight loss",
+      "Supports digestion",
+      "Promotes skin health",
+      "Hair strength",
+      "Rich in vitamin C",
+      "Mood booster"
+    ],
+    "safety": "Generally safe; may lower blood pressure avoid on hypotensive meds.",
+    "diseases": [
+      {
+        "image": "images/diseases/hib1.jpg",
+        "name": "High Blood Pressure",
+        "description": "Drink hibiscus tea daily to help reduce blood pressure."
+      },
+      {
+        "image": "images/diseases/hib2.jpg",
+        "name": "Liver Detox",
+        "description": "Use flower infusion to support liver function."
+      },
+      {
+        "image": "images/diseases/hib3.jpg",
+        "name": "Weight Management",
+        "description": "Drink cold hibiscus tea to boost metabolism."
+      },
+      {
+        "image": "images/diseases/hib4.jpg",
+        "name": "Hair Loss",
+        "description": "Apply hibiscus paste on scalp to promote growth & reduce dandruff."
+      },
+      {
+        "image": "images/diseases/hib5.jpg",
+        "name": "Hyperpigmentation",
+        "description": "Use flower extract topically to even skin tone."
+      }
+    ]
+  },
+  "Honge": {
+    "common_name": "Moringa",
+    "family": "Moringaceae",
+    "uses": [
+      "Rich nutrient profile",
+      "Boosts immunity",
+      "Lowers inflammation",
+      "Supports digestion",
+      "Balances blood sugar",
+      "Promotes skin hydration",
+      "Supports heart health",
+      "Rich in iron",
+      "Supports brain health",
+      "Natural diuretic"
+    ],
+    "safety": "Generally safe; high doses may lower blood pressure—caution if hypotensive.",
+    "diseases": [
+      {
+        "image": "images/diseases/diabetes.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Drink Moringa leaf tea daily to help regulate blood sugar."
+      },
+      {
+        "image": "images/diseases/anemia.jpg",
+        "name": "Anemia",
+        "description": "Eat cooked leaves or take leaf powder to boost iron levels."
+      },
+      {
+        "image": "images/diseases/arthritis.jpg",
+        "name": "Arthritis Pain",
+        "description": "Apply poultice of leaves on joints to ease inflammation."
+      },
+      {
+        "image": "images/diseases/dry skin.jpg",
+        "name": "Dry Skin",
+        "description": "Use leaf-infused oil to moisturize skin."
+      },
+      {
+        "image": "images/diseases/constipation.jpg",
+        "name": "Constipation",
+        "description": "Drink morning decoction to support bowel movement."
+      }
+    ]
+  },
+
+  "Insulin": {
+    "common_name": "Insulin Plant",
+    "family": "Lamiaceae",
+    "uses": [
+      "Helps regulate blood sugar",
+      "Anti-inflammatory",
+      "Supports wound healing",
+      "Rich in antioxidants",
+      "Supports digestion",
+      "Reduces cholesterol",
+      "Helps treat respiratory issues",
+      "Antibacterial",
+      "Stress relief",
+      "Promotes skin hydration"
+    ],
+    "safety": "Generally safe as culinary herb; may lower blood sugar—monitor if diabetic or on medications.",
+    "diseases": [
+      {
+        "image": "images/diseases/diabetes.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Boil leaves and drink decoction twice daily to help regulate blood sugar."
+      },
+      {
+        "image": "images/diseases/stomach ulcers.jpg",
+        "name": "Stomach Ulcers",
+        "description": "Drink cooled decoction daily to soothe gastric lining."
+      },
+      {
+        "image": "images/diseases/High Blood Pressure.jpg",
+        "name": "High Blood Pressure",
+        "description": "Take leaf tea once a day to support healthy blood pressure."
+      },
+      {
+        "image": "images/diseases/minor wounds.jpg",
+        "name": "Minor Wounds",
+        "description": "Apply poultice of crushed leaves to speed healing."
+      },
+      {
+        "image": "images/diseases/skin infections.jpg",
+        "name": "Skin Infections",
+        "description": "Use as topical wash or poultice to reduce bacteria and inflammation."
+      }
+    ]
+  },
+
+  "Jasmine": {
+    "common_name": "Jasmine",
+    "family": "Oleaceae",
+    "uses": [
+      "Calming aroma for stress relief",
+      "Nighttime sleep aid",
+      "Anti-inflammatory",
+      "Skin toner",
+      "Relieves headaches",
+      "Digestive support",
+      "Mood enhancer",
+      "Aphrodisiac",
+      "Antioxidant",
+      "Antiseptic"
+    ],
+    "safety": "Generally safe as aromatherapy or tea; use cautiously during pregnancy and allergies.",
+    "diseases": [
+      {
+        "image": "images/diseases/stress.jpg",
+        "name": "Stress & Anxiety",
+        "description": "Inhale jasmine-scented steam or drink tea to promote relaxation."
+      },
+      {
+        "image": "images/diseases/insomnia.jpg",
+        "name": "Insomnia",
+        "description": "Sip jasmine tea before bed to improve sleep quality."
+      },
+      {
+        "image": "images/diseases/headache.jpg",
+        "name": "Headaches",
+        "description": "Apply jasmine-infused oil to temples to relieve tension headaches."
+      },
+      {
+        "image": "images/diseases/dry skin.jpg",
+        "name": "Dry Skin",
+        "description": "Use diluted jasmine oil as a skin toner to hydrate and soothe."
+      },
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Cough & Cold",
+        "description": "Add flowers to hot water and inhale steam or drink as infusion."
+      }
+    ]
+  },
+
+  "Lemon": {
+    "common_name": "Lemon",
+    "family": "Rutaceae",
+    "uses": [
+      "Rich Vitamin C source",
+      "Lowers fever",
+      "Aids digestion",
+      "Supports weight loss",
+      "Boosts immunity",
+      "Treats sore throat",
+      "Promotes skin health",
+      "Freshens breath",
+      "Reduces cholesterol",
+      "Antioxidant"
+    ],
+    "safety": "Generally safe; acidic—may irritate stomach or damage enamel with excessive use.",
+    "diseases": [
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Common Cold",
+        "description": "Drink warm water with lemon and honey to soothe sore throat and boost immunity."
+      },
+      {
+        "image": "images/diseases/fever.jpg",
+        "name": "Fever",
+        "description": "Squeeze lemon juice in lukewarm water and sip to reduce fever symptoms."
+      },
+      {
+        "image": "images/diseases/indigestion.jpg",
+        "name": "Indigestion",
+        "description": "Drink lemon water before meals to stimulate digestion."
+      },
+      {
+        "image": "images/diseases/weight management.jpg",
+        "name": "Weight Management",
+        "description": "Starting the day with warm lemon water helps with metabolism and detox."
+      },
+      {
+        "image": "images/diseases/age spots.jpg",
+        "name": "Age Spots",
+        "description": "Apply diluted lemon juice on spots overnight to lighten pigmentation."
+      }
+    ]
+  },
+
+  "Lemon_grass": {
+    "common_name": "Lemongrass",
+    "family": "Poaceae",
+    "uses": [
+      "Aromatic relaxant",
+      "Anti-inflammatory",
+      "Digestive aid",
+      "Natural insect repellent",
+      "Supports oral health",
+      "Antioxidant",
+      "Reduces fever",
+      "Blood pressure support",
+      "Muscle relaxant",
+      "Supports skin health"
+    ],
+    "safety": "Generally safe; can cause allergic skin reactions; avoid during pregnancy in large doses.",
+    "diseases": [
+      {
+        "image": "images/diseases/fever.jpg",
+        "name": "Fever",
+        "description": "Drink lemongrass tea 3 times daily to help reduce fever."
+      },
+      {
+        "image": "images/diseases/indigestion.jpg",
+        "name": "Indigestion & Bloating",
+        "description": "Sip warm infusions after meals to relieve bloating."
+      },
+      {
+        "image": "images/diseases/joint pain.jpg",
+        "name": "Joint Pain",
+        "description": "Apply cooled tea compress on painful joints to ease inflammation."
+      },
+      {
+        "image": "images/diseases/headache.jpg",
+        "name": "Headache",
+        "description": "Inhale steam with lemongrass or drink tea to relieve tension."
+      },
+      {
+        "image": "images/diseases/mouth ulcer.jpg",
+        "name": "Mouth Ulcers",
+        "description": "Rinse with diluted lemongrass infusion to promote healing."
+      }
+    ]
+  },
+
+  "Mango": {
+    "common_name": "Mango",
+    "family": "Anacardiaceae",
+    "uses": [
+      "Rich in vitamins A & C",
+      "Boosts immunity",
+      "Improves digestion",
+      "Supports skin health",
+      "Enhances vision",
+      "Supports heart health",
+      "Anti-inflammatory",
+      "Promotes weight management",
+      "Rich antioxidant",
+      "Supports bone health"
+    ],
+    "safety": "Generally safe; may cause allergies or digestive issues in sensitive individuals; peel can be irritant.",
+    "diseases": [
+      {
+        "image": "images/diseases/constipation.jpg",
+        "name": "Constipation",
+        "description": "Eat ripe mangoes or drink pulp blended with water to promote bowel movements."
+      },
+      {
+        "image": "images/diseases/acne.jpg",
+        "name": "Acne / Skin Blemishes",
+        "description": "Apply pulp mask for 15 min to reduce oiliness and clear skin."
+      },
+      {
+        "image": "images/diseases/fever.jpg",
+        "name": "Fever",
+        "description": "Drink mango leaf decoction to reduce body temperature."
+      },
+      {
+        "image": "images/diseases/anemia.jpg",
+        "name": "Anemia",
+        "description": "Eat mangoes or drink juice to improve iron absorption."
+      },
+      {
+        "image": "images/diseases/dehydration.jpg",
+        "name": "Dehydration",
+        "description": "Blend mango pulp with water or coconut water to rehydrate and replenish nutrients."
+      }
+    ]
+  },
+
+  "Mint": {
+    "common_name": "Mint",
+    "family": "Lamiaceae",
+    "uses": [
+      "Aids digestion",
+      "Relieves nausea",
+      "Reduces headache",
+      "Freshens breath",
+      "Anti-inflammatory",
+      "Relieves congestion",
+      "Supports skin health",
+      "Stress relief",
+      "Rich in antioxidants",
+      "Boosts immunity"
+    ],
+    "safety": "Generally safe; may cause heartburn or allergic reactions in some; avoid high doses during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/indigestion.jpg",
+        "name": "Indigestion & Bloating",
+        "description": "Drink mint tea after meals to soothe digestive discomfort and reduce gas."
+      },
+      {
+        "image": "images/diseases/headache.jpg",
+        "name": "Tension Headache",
+        "description": "Inhale steam with mint or apply diluted oil to temples for relief."
+      },
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Cold & Congestion",
+        "description": "Use mint in steam inhalation to clear nasal passageways."
+      },
+      {
+        "image": "images/diseases/bad breath.jpg",
+        "name": "Bad Breath",
+        "description": "Chew fresh mint leaves or rinse with mint-infused water for fresh breath."
+      },
+      {
+        "image": "images/diseases/skin_itch.jpg",
+        "name": "Skin Irritation",
+        "description": "Apply crushed leaves as a paste to calm itchy or inflamed skin."
+      }
+    ]
+  },
+
+  "Nagadali": {
+    "common_name": "Amaranthus Gangeticus",
+    "family": "Amaranthaceae",
+    "uses": [
+      "Rich in vitamins A & C",
+      "Supports digestion",
+      "Promotes healthy blood",
+      "Boosts immunity",
+      "Supports bone health",
+      "Helps detoxify body",
+      "Anti-inflammatory",
+      "Rich in antioxidants",
+      "Supports eye health",
+      "May help in weight management"
+    ],
+    "safety": "Generally safe when cooked; raw leaves can contain oxalates—avoid in kidney stone patients.",
+    "diseases": [
+      {
+        "image": "images/diseases/anemia.jpg",
+        "name": "Anemia",
+        "description": "Eat cooked Nagadali leaves as part of daily diet to increase iron intake."
+      },
+      {
+        "image": "images/diseases/bone weakness.jpg",
+        "name": "Bone Weakness",
+        "description": "Regularly include cooked leaves to support calcium absorption."
+      },
+      {
+        "image": "images/diseases/constipation.jpg",
+        "name": "Constipation",
+        "description": "Consume as sautéed greens to add fiber and promote bowel movement."
+      },
+      {
+        "image": "images/diseases/dull skin.jpg",
+        "name": "Dull Skin",
+        "description": "Include in smoothies or soups for vitamins that enhance complexion."
+      },
+      {
+        "image": "images/diseases/poor vision.jpg",
+        "name": "Poor Vision",
+        "description": "Consume regularly to support eye health via vitamin A and lutein."
+      }
+    ]
+  },
+
+  "Neem": {
+    "common_name": "Neem",
+    "family": "Meliaceae",
+    "uses": [
+      "Antibacterial",
+      "Antifungal",
+      "Anti-inflammatory",
+      "Skin care",
+      "Supports oral health",
+      "Blood purifier",
+      "Immune booster",
+      "Supports liver",
+      "Reduces fever",
+      "Anti-parasitic"
+    ],
+    "safety": "Do not use during pregnancy; high doses may affect liver or kidneys.",
+    "diseases": [
+      {
+        "image": "images/diseases/acne.jpg",
+        "name": "Acne & Pimples",
+        "description": "Apply neem paste or oil on affected areas twice daily to reduce lesions."
+      },
+      {
+        "image": "images/diseases/eczema.jpg",
+        "name": "Eczema & Psoriasis",
+        "description": "Use neem-based cream or oil to soothe inflammation and itching."
+      },
+      {
+        "image": "images/diseases/mouth infection.jpg",
+        "name": "Oral Infections",
+        "description": "Use neem twigs as dental sticks or rinse with neem tea to reduce bacteria."
+      },
+      {
+        "image": "images/diseases/malaria.jpg",
+        "name": "Malaria Prevention",
+        "description": "Drink diluted neem leaf decoction to help ward off mosquito-borne illnesses."
+      },
+      {
+        "image": "images/diseases/diabetes.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Consume neem leaf juice early morning to help regulate blood sugar levels."
+      }
+    ]
+  },
+
+  "Nithyapushpa": {
+    "common_name": "Sesbania Grandiflora",
+    "family": "Fabaceae",
+    "uses": [
+      "Rich in vitamins A & C",
+      "Supports digestion",
+      "Anti-inflammatory",
+      "Respiratory support",
+      "Bone health",
+      "Improves eyesight",
+      "Boosts immunity",
+      "Promotes healthy skin",
+      "Reduces fever",
+      "Aids weight loss"
+    ],
+    "safety": "Generally safe when cooked; raw flower may cause mild digestive upset.",
+    "diseases": [
+      {
+        "image": "images/diseases/fever.jpg",
+        "name": "Fever",
+        "description": "Boil flowers to make decoction and drink to reduce fever symptoms."
+      },
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Cough & Cold",
+        "description": "Use steam inhalation with boiled flowers or drink tea to relieve symptoms."
+      },
+      {
+        "image": "images/diseases/eye infections.jpg",
+        "name": "Eye Infections",
+        "description": "Apply cooled flower extract on eyes as a soothing wash."
+      },
+      {
+        "image": "images/diseases/asthma.jpg",
+        "name": "Asthma",
+        "description": "Drink mixture of flowers and honey daily to improve respiratory health."
+      },
+      {
+        "image": "images/diseases/dry skin.jpg",
+        "name": "Dry Skin",
+        "description": "Apply paste of flowers and oil to moisturize and improve skin texture."
+      }
+    ]
+  },
+
+  "Nooni": {
+    "common_name": "Vitex Negundo",
+    "family": "Lamiaceae",
+    "uses": [
+      "Anti-inflammatory",
+      "Pain relief (joints)",
+      "Fever reducer",
+      "Antioxidant",
+      "Supports respiratory health",
+      "Wound healing",
+      "Diuretic",
+      "Antibacterial",
+      "Migraine relief",
+      "Skin health"
+    ],
+    "safety": "Generally safe; may lower fertility in large amounts; avoid during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/arthritis.jpg",
+        "name": "Arthritis & Joint Pain",
+        "description": "Apply topical oil or paste of leaves daily to ease joint inflammation."
+      },
+      {
+        "image": "images/diseases/migraine.jpg",
+        "name": "Migraine",
+        "description": "Drink boiled leaf decoction with honey to reduce headache frequency."
+      },
+      {
+        "image": "images/diseases/fever.jpg",
+        "name": "Fever",
+        "description": "Take warm water decoction of leaves to reduce body temperature."
+      },
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Cold & Flu",
+        "description": "Inhale steam with leaf extract or drink hot brew to ease congestion."
+      },
+      {
+        "image": "images/diseases/wound infection.jpg",
+        "name": "Wound Infection",
+        "description": "Apply paste or oil to wounds to promote healing and prevent infection."
+      }
+    ]
+  },
+
+    "Pappaya": {
+    "common_name": "Papaya",
+    "family": "Caricaceae",
+    "uses": [
+      "Aids digestion (papain enzyme)",
+      "Helps break down proteins",
+      "Boosts immunity",
+      "Rich in vitamin C",
+      "Anti-inflammatory",
+      "Supports skin health",
+      "Promotes wound healing",
+      "Supports weight management",
+      "Antioxidant",
+      "Promotes heart health"
+    ],
+    "safety": "Generally safe; latex may cause uterine contractions—avoid in pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/constipation.jpg",
+        "name": "Constipation",
+        "description": "Eat ripe papaya or drink papaya juice to support digestion and bowel movement."
+      },
+      {
+        "image": "images/diseases/wound infection.jpg",
+        "name": "Slow Wound Healing",
+        "description": "Apply mashed papaya pulp to wound to aid faster healing."
+      },
+      {
+        "image": "images/diseases/skin inflammation.jpg",
+        "name": "Skin Inflammation",
+        "description": "Apply crushed papaya leaves topically to reduce swelling."
+      },
+      {
+        "image": "images/diseases/fever.jpg",
+        "name": "Fever",
+        "description": "Drink decoction made from leaves or bark to reduce fever symptoms."
+      },
+      {
+        "image": "images/diseases/intestinal parasites.jpg",
+        "name": "Intestinal Parasites",
+        "description": "Chew papaya seeds or take seed extract under supervision to help eliminate parasites."
+      }
+    ]
+  },
+
+  "Pepper": {
+    "common_name": "Black Pepper",
+    "family": "Piperaceae",
+    "uses": [
+      "Improves digestion",
+      "Enhances nutrient absorption",
+      "Supports metabolism",
+      "Anti-inflammatory",
+      "Antioxidant",
+      "Aids respiratory health",
+      "Promotes oral health",
+      "Rich in vitamin K",
+      "Relieves sinus congestion",
+      "Natural cough remedy"
+    ],
+    "safety": "Generally safe; excessive consumption may cause gastrointestinal irritation.",
+    "diseases": [
+      {
+        "image": "images/diseases/indigestion.jpg",
+        "name": "Indigestion & Gas",
+        "description": "Take pepper powder with warm water after meals to stimulate digestion."
+      },
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Common Cold",
+        "description": "Drink pepper-honey concoction to relieve cough and nasal congestion."
+      },
+      {
+        "image": "images/diseases/sinusitis.jpg",
+        "name": "Sinusitis",
+        "description": "Inhale steam with pepper infusion to clear sinuses."
+      },
+      {
+        "image": "images/diseases/toothache.jpg",
+        "name": "Toothache",
+        "description": "Apply paste of pepper and salt to the aching area for pain relief."
+      },
+      {
+        "image": "images/diseases/joint pain.jpg",
+        "name": "Joint Pain",
+        "description": "Consume pepper tea to reduce inflammation and discomfort."
+      }
+    ]
+  },
+  "Pomegranate": {
+    "common_name": "Pomegranate",
+    "family": "Lythraceae",
+    "uses": [
+      "Rich in antioxidants",
+      "Supports heart health",
+      "Anti-inflammatory",
+      "Boosts immunity",
+      "Improves digestion",
+      "Helps regulate blood sugar",
+      "Supports urinary health",
+      "Enhances skin complexion",
+      "Rich in vitamin C",
+      "Aids in weight loss"
+    ],
+    "safety": "Generally safe; may interact with certain medications—consult doctor if on blood pressure or cholesterol drugs.",
+    "diseases": [
+      {
+        "image": "images/diseases/High Blood Pressure.jpg",
+        "name": "High Blood Pressure",
+        "description": "Drink pomegranate juice daily to support cardiovascular health."
+      },
+      {
+        "image": "images/diseases/urinary infection.jpg",
+        "name": "Urinary Tract Infection",
+        "description": "Drink juice to help prevent UTIs and bacterial growth."
+      },
+      {
+        "image": "images/diseases/aging skin.jpg",
+        "name": "Aging Skin",
+        "description": "Use topical peel extract to hydrate and rejuvenate skin."
+      },
+      {
+        "image": "images/diseases/arthritis.jpg",
+        "name": "Arthritis",
+        "description": "Take seed extract or juice to help reduce inflammation and joint pain."
+      },
+      {
+        "image": "images/diseases/diabetes.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Consume juice in moderation to help regulate blood sugar under supervision."
+      }
+    ]
+  },
+
+   "Raktachandini": {
+    "common_name": "Clitoria ternatea (Red Flowers)",
+    "family": "Fabaceae",
+    "uses": [
+      "Rich in antioxidants",
+      "Supports brain health",
+      "Anti-inflammatory",
+      "Enhances vision",
+      "Supports skin health",
+      "Boosts immunity",
+      "Natural dye",
+      "Helps reduce blood pressure",
+      "Stress relief",
+      "Promotes digestive health"
+    ],
+    "safety": "Generally safe; avoid excessive use during pregnancy.",
+    "diseases": [
+      {
+        "image": "images/diseases/stress.jpg",
+        "name": "Stress & Anxiety",
+        "description": "Drink decoction from petals to promote relaxation and mental clarity."
+      },
+      {
+        "image": "images/diseases/eye infections.jpg",
+        "name": "Eye Fatigue",
+        "description": "Use cooled infusion as eye wash to soothe tired eyes."
+      },
+      {
+        "image": "images/diseases/memory decline.jpg",
+        "name": "Memory Decline",
+        "description": "Take petal extract regularly to support cognitive function."
+      },
+      {
+        "image": "images/diseases/inflammation.jpg",
+        "name": "Skin Inflammation",
+        "description": "Apply paste of petals to inflamed skin to reduce redness and swelling."
+      },
+      {
+        "image": "images/diseases/Urinary infection.jpg",
+        "name": "Urinary Disorders",
+        "description": "Drink decoction to support kidney and urinary tract health."
+      }
+    ]
+  },
+
+  "Rose": {
+    "common_name": "Rose",
+    "family": "Rosaceae",
+    "uses": [
+      "Calming aroma",
+      "Skin toner",
+      "Rich in vitamin C",
+      "Supports digestion",
+      "Anti-inflammatory",
+      "Anti-aging",
+      "Mood booster",
+      "Reduces headaches",
+      "Supports hydration",
+      "Rich in antioxidants"
+    ],
+    "safety": "Generally safe; may cause allergic skin reactions in sensitive individuals.",
+    "diseases": [
+      {
+        "image": "images/diseases/stress.jpg",
+        "name": "Stress & Anxiety",
+        "description": "Inhale rose-scented steam or drink rose tea to promote relaxation."
+      },
+      {
+        "image": "images/diseases/dry skin.jpg",
+        "name": "Dry Skin",
+        "description": "Apply rose water as toner to hydrate and soothe skin."
+      },
+      {
+        "image": "images/diseases/headache.jpg",
+        "name": "Headache",
+        "description": "Inhale or massage with diluted rose oil to relieve tension."
+      },
+      {
+        "image": "images/diseases/constipation.jpg",
+        "name": "Constipation",
+        "description": "Drink rose petal infusion to gently stimulate bowel movement."
+      },
+      {
+        "image": "images/diseases/mouth ulcer.jpg",
+        "name": "Mouth Ulcers",
+        "description": "Rinse with rose water solution to soothe ulcerated tissue."
+      }
+    ]
+  },
+
+   "Sapota": {
+    "common_name": "Sapodilla",
+    "family": "Sapotaceae",
+    "uses": [
+      "Rich in fiber",
+      "Supports digestion",
+      "Boosts immunity",
+      "Rich in vitamins A & C",
+      "Anti-inflammatory",
+      "Promotes oral health",
+      "Supports skin health",
+      "Aids weight control",
+      "Provides energy",
+      "Supports bone health"
+    ],
+    "safety": "Generally safe; excessive consumption may cause bloating or diarrhea.",
+    "diseases": [
+      {
+        "image": "images/diseases/constipation.jpg",
+        "name": "Constipation",
+        "description": "Eat ripe sapota or pitted fruit to help smooth bowel movements."
+      },
+      {
+        "image": "images/diseases/mouth ulcer.jpg",
+        "name": "Mouth Ulcers & Sore Throat",
+        "description": "Drinking sapota pulp in warm water soothes throat irritation."
+      },
+      {
+        "image": "images/diseases/Anemia.jpg",
+        "name": "Anemia",
+        "description": "Consume regularly to improve iron levels and energy."
+      },
+      {
+        "image": "images/diseases/aging skin.jpg",
+        "name": "Skin Aging",
+        "description": "Use pulp in face masks to nourish and soften skin."
+      },
+      {
+        "image": "images/diseases/poor vision.jpg",
+        "name": "Poor Vision",
+        "description": "Eat fruit for vitamin A to support retinal health."
+      }
+    ]
+  },
+
+  "Tulasi": {
+    "common_name": "Holy Basil",
+    "family": "Lamiaceae",
+    "uses": [
+      "Reduces stress and anxiety",
+      "Boosts immunity",
+      "Helps manage diabetes",
+      "Supports respiratory health",
+      "Anti-inflammatory",
+      "Antioxidant",
+      "Supports oral health",
+      "Aids digestion",
+      "Promotes skin health",
+      "Supports liver function"
+    ],
+    "safety": "Safe when used in moderation; consult during pregnancy or if on blood thinners.",
+    "diseases": [
+      {
+        "image": "images/diseases/stress.jpg",
+        "name": "Stress & Anxiety",
+        "description": "Drink Tulasi tea twice daily to calm nerves and reduce stress."
+      },
+      {
+        "image": "images/diseases/cold.jpg",
+        "name": "Common Cold & Flu",
+        "description": "Boil leaves with ginger and honey for steam or tea to relieve symptoms."
+      },
+      {
+        "image": "images/diseases/diabetes.jpg",
+        "name": "Type 2 Diabetes",
+        "description": "Chew 3-5 fresh leaves morning and evening to help regulate blood sugar."
+      },
+      {
+        "image": "images/diseases/asthma.jpg",
+        "name": "Asthma & Bronchitis",
+        "description": "Inhale steam or drink decoction to ease breathing difficulty."
+      },
+      {
+        "image": "images/diseases/acne.jpg",
+        "name": "Acne & Skin Infections",
+        "description": "Apply crushed leaves or diluted extract on affected area to reduce inflammation."
+      }
+    ]
+  },
+
+  "Wood_sorel": {
+    "common_name": "Oxalis corniculata",
+    "family": "Oxalidaceae",
+    "uses": [
+      "Digestive aid",
+      "Anti-inflammatory",
+      "Supports liver health",
+      "Rich in vitamin C",
+      "Rich in antioxidants",
+      "Helps treat snake bites (traditional)",
+      "Supports wound healing",
+      "Natural diuretic",
+      "Aids hydrate skin",
+      "Blood purifier"
+    ],
+    "safety": "Contains oxalates—avoid excessive use especially in kidney stone patients.",
+    "diseases": [
+      {
+        "image": "images/diseases/indigestion.jpg",
+        "name": "Indigestion",
+        "description": "Drink infusion of leaves to soothe the digestive tract."
+      },
+      {
+        "image": "images/diseases/minor wounds.jpg",
+        "name": "Minor Wounds",
+        "description": "Apply crushed leaves to wounds to aid healing."
+      },
+      {
+        "image": "images/diseases/skin inflammation.jpg",
+        "name": "Skin Inflammation",
+        "description": "Use as topical paste to reduce redness and swelling."
+      },
+      {
+        "image": "images/diseases/liver.jpg",
+        "name": "Liver Support",
+        "description": "Take leaf decoction to support liver detox functions."
+      },
+      {
+        "image": "images/diseases/urinary infection.jpg",
+        "name": "Urinary Tract Health",
+        "description": "Drink tea to support kidney and urinary tract"
+      }
+    ]
+  }
+}
+
+
+
+
